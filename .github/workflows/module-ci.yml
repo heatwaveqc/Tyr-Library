@@ -1,0 +1,15 @@
+name: Module CI
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  module:
+    uses: heatwaveqc/Tyr-Development-Standards/.github/workflows/standalone-module-ci.yml@a7d47e9fabad6511c7e1958d24a6c1c1f7a18d22
+    with:
+      gradle_version: '8.14.3'
+      mod_id: tyr_library
