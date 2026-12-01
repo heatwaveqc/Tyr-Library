@@ -1,7 +1,10 @@
 # Tyr Library
 Minecraft 1.21.1, NeoForge 21.1.265, Java 21. Version 0.1.0-dev, mod ID tyr_library.
 Owner approved common library architecture in standards issue #8, Nov 30 2026.
-Owner decision Nov 30: this repository is the permanent home of Tyr Library, under libraries/tyr-library. It is an independently versioned and built Minecraft mod, not a runtime dependency on the governance documents or other standards tools. No consumer changes or distribution yet.
+Owner decision Dec 1: Tyr-Library is the canonical independent source repository (history-preserving import from standards `libraries/tyr-library` completed in #1/#3). It is an independently versioned and built Minecraft mod, not a runtime dependency on the governance documents or other standards tools. No consumer changes or distribution yet.
+
+## Migration priority
+Coordinate with [Tyr-Progression #1](https://github.com/heatwaveqc/Tyr-Progression/issues/1) and #4: import/refactor in destination repositories rather than finish embedded refactors then migrate again. Extract shared infrastructure only with concrete consumer evidence, narrow contracts and compatibility tests. Preserve existing discoverability APIs; never depend on Progression or other consuming mods. TMM retains its installed implementation until reviewed, versioned artifacts and authorized QA/cutover. No new runtime or publishing authority.
 
 ## First capability: viewer discoverability
 * Public content: use PublicItems.populate in an owned creative tab displayItems callback; pass mod namespace, mod-owned deferred item holders (including block items), explicit visibility predicate, and valid representative stack factory. No JEI/EMI per-item registration. Never feed the entire global registry.
