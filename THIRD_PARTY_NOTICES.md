@@ -52,3 +52,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ```
+
+## Optional provider metadata extraction (Library #4)
+
+Original Tyr loader metadata adapters derive from the Progression and Economy exact-source examples listed in docs/optional-provider-contract.md. No upstream provider classes or assets copied. Existing TMM MIT notice above retained; no new redistributed dependency.
