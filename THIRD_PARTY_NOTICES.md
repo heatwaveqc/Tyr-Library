@@ -60,3 +60,7 @@ Original Tyr loader metadata adapters derive from the Progression and Economy ex
 ## Live registry evidence and protection extraction (Library #4)
 
 ProtectionGuards is a package-only relocation from Tyr-Progression `f8590e61f10a4c9b484e4daa1c6768209c8e873c` blob `ed01c95aceef6a7d0e6180aa7a516baa8bdf0f22`, under retained TMM MIT notice above. RegistryMembership adapts the live registry membership pattern from PlayerConditions.java (blob `7bf13870f4d632b9badc452f54dc462381e7567b`), itself adapted from HaooooZhang/Epiphany revision `1cbffb31ef4474fec73d66f1a888b4db27c4a71d`, BiomeCondition.java. Original MIT license retained in third_party_licenses/Epiphany.txt, included in the JAR. Original TMM contributors 2026 modifications and Tyr Library credit retained. No provider classes/assets redistributed.
+
+## Cooldown and native invocation extraction (Library #4)
+
+Original Tyr mechanics adapted from Progression fe5aad82ed5b9afabf8a2364dffe5bbe194ba5bc, exact donor blobs 3028961cb7a0d073d6367d90e56ea4bc2e9d556c, b0570091b4839e87899be8668700290c3f69ed1b, 243a08cdb5403f00a3df30aef98747c156fca703, 3ce377d4a941ebce2221b62b7d2feb67858ce222, 3601cd48edeff8140570fb6c84cc778584e2eff8. Source paths and consumer evidence in docs/cooldown-and-native-receipt-contract.md. Retain the original TMM MIT notice above; no additional third-party dependency, code or assets.
