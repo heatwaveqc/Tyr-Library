@@ -26,4 +26,5 @@ tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
 // Bundle applicable license and attribution in the standalone module archive.
 tasks.named('jar', Jar) {
     from('LICENSE', 'THIRD_PARTY_NOTICES.md')
+    from('third_party_licenses') { into 'third_party_licenses' }
 }
