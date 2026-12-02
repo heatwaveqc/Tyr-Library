@@ -72,3 +72,7 @@ Original Tyr mechanics adapted from Progression `b441e868a4b9a7c37e11df84b9318ff
 ## Condition and comparison extraction (Library #4)
 
 From Tyr-Progression `ba4fa17b98247886db520217aaf61974c1c06da8`: Condition.java (35c43ba869a932abd8acff06be9a8169df21afde); Comparison.java (e41bcc5c6662c178bfa1f273619b29e52ece07f1); PlayerConditions.java (dfe4fb2b59321ef827ddba913c563c9136e149de); ContextConditions.java (0ebe98e9694d381534eb5ec3281d622763608082); ConditionSpec.java (56cf37fdf06eb453b51370456d8e64582609e8a9); EnvironmentalMath.java (1d4b6aa6dcca17d600dcbc727b20e6b5a7cb6bde). Condition, Comparison and PlayerConditions package-only relocations retain upstream Epiphany MIT headers, exact revision 1cbffb31ef4474fec73d66f1a888b4db27c4a71d, and bundled third_party_licenses/Epiphany.txt; original TMM modifications and MIT notice retained. NativeContextConditions and bounds/registry adapt original Tyr mechanics. See docs/condition-contract.md. No new third-party dependency.
+
+## Native observations, state and transaction extraction (Library #4)
+
+Original Tyr mechanics adapted from Progression bfabe2dbf2aead93c84fada49fb9ff672853ac9a; exact paths/blobs in docs/observation-state-transaction-contract.md. Existing TMM MIT grant retained. No native provider classes or assets copied; no new redistributed dependency.
