@@ -9,6 +9,12 @@ java.toolchain.languageVersion = JavaLanguageVersion.of(21)
 neoForge {
     version = '21.1.265'
     mods { tyr_library { sourceSet(sourceSets.main) } }
+    // Use ModDevGradle's NeoForge-aware JUnit launcher, not a bare JVM with mapped classes.
+    // Native registry fixtures need FML initialization; no server/world is launched.
+    unitTest {
+        enable()
+        testedMod = mods.tyr_library
+    }
 }
 repositories {
     mavenCentral()
@@ -20,10 +26,14 @@ dependencies {
     testImplementation 'org.junit.jupiter:junit-jupiter:5.11.4'
     testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
 }
-tasks.named('test', Test) { useJUnitPlatform() }
+tasks.named('test', Test) {
+    useJUnitPlatform()
+    testLogging { exceptionFormat = 'full' }
+}
 tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
 
 // Bundle applicable license and attribution in the standalone module archive.
 tasks.named('jar', Jar) {
     from('LICENSE', 'THIRD_PARTY_NOTICES.md')
+    from('third_party_licenses') { into 'third_party_licenses' }
 }
