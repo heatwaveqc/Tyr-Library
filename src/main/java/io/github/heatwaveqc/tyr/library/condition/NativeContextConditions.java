@@ -51,7 +51,7 @@ public final class NativeContextConditions {
             for(var pos:net.minecraft.core.BlockPos.betweenClosed(center.offset(-radius,-radius,-radius),center.offset(radius,radius,radius))){
                 if(center.distSqr(pos)>radius*radius||level.isOutsideBuildHeight(pos))continue;
                 if(!level.hasChunkAt(pos)){incomplete=true;continue;}
-                if(blockMatches(target,level.getBlockState(pos))&&++count>=minimum){cache.put(p,new Sample(level,center,now,PASS));return PASS;}
+                if(NativeSelectors.block(target,level.getBlockState(pos))&&++count>=minimum){cache.put(p,new Sample(level,center,now,PASS));return PASS;}
             }
             var result=incomplete?UNAVAILABLE:FAIL;cache.put(p,new Sample(level,center,now,result));return result;
         };
@@ -67,7 +67,7 @@ public final class NativeContextConditions {
             if(!p.onGround())return FAIL;
             var pos=p.getOnPos();var level=p.serverLevel();
             if(!level.hasChunkAt(pos))return UNAVAILABLE;
-            return truth(blockMatches(target,level.getBlockState(pos)));
+            return truth(NativeSelectors.block(target,level.getBlockState(pos)));
         };
     }
     /** Direct sky exposure with effective daylight, not torch light or unadjusted skylight at night. */
@@ -126,22 +126,10 @@ public final class NativeContextConditions {
         ResourceLocation id=wildcard?null:ResourceLocation.parse(tag?target.substring(1):target);
         return p->{
             if(!wildcard&&(tag?!RegistryMembership.tagResolved(BuiltInRegistries.ITEM,TagKey.create(Registries.ITEM,id)):!RegistryMembership.idResolved(BuiltInRegistries.ITEM,id)))return UNAVAILABLE;
-            return truth(slots.stream().map(p::getItemBySlot).anyMatch(stack->!stack.isEmpty()&&itemMatches(target,stack)));
+            return truth(slots.stream().map(p::getItemBySlot).anyMatch(stack->!stack.isEmpty()&&NativeSelectors.item(target,stack)));
         };
     }
 
-    private static boolean blockMatches(String selector,net.minecraft.world.level.block.state.BlockState state){
-        if(selector.isEmpty()||selector.equals("*"))return true;
-        var id=ResourceLocation.parse(selector.startsWith("#")?selector.substring(1):selector);
-        return selector.startsWith("#")?state.is(TagKey.create(Registries.BLOCK,id)):
-            BuiltInRegistries.BLOCK.getKey(state.getBlock()).equals(id);
-    }
-    private static boolean itemMatches(String selector,net.minecraft.world.item.ItemStack stack){
-        if(selector.isEmpty()||selector.equals("*"))return true;
-        var id=ResourceLocation.parse(selector.startsWith("#")?selector.substring(1):selector);
-        return selector.startsWith("#")?stack.is(TagKey.create(Registries.ITEM,id)):
-            BuiltInRegistries.ITEM.getKey(stack.getItem()).equals(id);
-    }
     public static int daylight(int sky,int darken){
         return Math.max(0,Math.min(15,sky)-Math.max(0,darken));
     }
