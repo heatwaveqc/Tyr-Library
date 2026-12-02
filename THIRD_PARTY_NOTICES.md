@@ -64,3 +64,7 @@ ProtectionGuards is a package-only relocation from Tyr-Progression `f8590e61f10a
 ## Cooldown and native invocation extraction (Library #4)
 
 Original Tyr mechanics adapted from Progression fe5aad82ed5b9afabf8a2364dffe5bbe194ba5bc, exact donor blobs 3028961cb7a0d073d6367d90e56ea4bc2e9d556c, b0570091b4839e87899be8668700290c3f69ed1b, 243a08cdb5403f00a3df30aef98747c156fca703, 3ce377d4a941ebce2221b62b7d2feb67858ce222, 3601cd48edeff8140570fb6c84cc778584e2eff8. Source paths and consumer evidence in docs/cooldown-and-native-receipt-contract.md. Retain the original TMM MIT notice above; no additional third-party dependency, code or assets.
+
+## Bounded area scheduling and owned attribute projection (Library #4)
+
+Original Tyr mechanics adapted from Progression `b441e868a4b9a7c37e11df84b9318ff8761d4752`: foundation/AreaScheduler.java (e3deacfdd32491743053426798cea69bab35d319); foundation/AttributeProjectionPolicy.java (9f1701c2c541073965ac48af6e632d8be3fb2e1f); runtime/AttributeRuntime.java (124100a78952253d8d054e7d949ec50094d31238). Source and ownership boundaries documented in docs/attribute-and-area-contract.md. Retain original TMM MIT notice above. No AttributeCap or third-party adapted implementation moved in this pass.
