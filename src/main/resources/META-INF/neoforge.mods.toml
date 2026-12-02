@@ -1,6 +1,6 @@
 modLoader="javafml"
 loaderVersion="[1,)"
-license="All Rights Reserved"
+license="MIT"
 [[mods]]
 modId="tyr_library"
 version="0.1.0-dev"
