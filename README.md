@@ -1,4 +1,8 @@
 # Tyr Library
+
+**By heatwaveqc, ChatGPT, and the Tyr Library contributors.**
+
+Original Tyr software is licensed under [MIT](LICENSE), subject to applicable third-party rights and [notices](THIRD_PARTY_NOTICES.md). License selection does not authorize distribution; release gates and consumer cutover remain separate.
 Minecraft 1.21.1, NeoForge 21.1.265, Java 21. Version 0.1.0-dev, mod ID tyr_library.
 Owner approved common library architecture in standards issue #8, Nov 30 2026.
 Owner decision Dec 1: Tyr-Library is the canonical independent source repository (history-preserving import from standards `libraries/tyr-library` completed in #1/#3). It is an independently versioned and built Minecraft mod, not a runtime dependency on the governance documents or other standards tools. No consumer changes or distribution yet.

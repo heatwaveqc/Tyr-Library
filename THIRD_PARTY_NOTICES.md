@@ -1,0 +1,25 @@
+# Attribution and third-party boundary
+
+**By heatwaveqc, ChatGPT, and the Tyr Library contributors.**
+
+The MIT grant applies to original Tyr Library software and associated documentation where its contributors have authority to license them. It does not override third-party rights, notices, or prior grants. AI-assisted contribution credit does not assert legal authorship or copyright ownership or add conditions to MIT.
+
+## Reviewed source provenance
+
+- Original shared module: [Tyr-Development-Standards #9](https://github.com/heatwaveqc/Tyr-Development-Standards/pull/9), initial source commit `fab267cef0167744530c105b99212f3007499efc`; donor snapshot `7a1f038f891c387f261d2ccf3abae81ebbf0fa70`, `libraries/tyr-library`.
+- History-preserving import: [Tyr-Library #1](https://github.com/heatwaveqc/Tyr-Library/issues/1) and [#3](https://github.com/heatwaveqc/Tyr-Library/pull/3), with exact donor tree and retained ancestry.
+- Review baseline: `523e26f74c6cd90fffbbb4bfca9efc5e7696510d`. Reviewed all eleven production Java files, one test Java file, localization JSON, native metadata and Gradle configuration. The module's own discovery and adapter code uses external APIs; no embedded third-party source notice or third-party asset was identified in this bounded inventory. This is a source/provenance review, not an independent legal determination of ownership.
+
+## Dependencies (not redistributed by this module)
+
+| Dependency | Version / identifier | Boundary |
+| --- | --- | --- |
+| Minecraft | 1.21.1 | Game/platform; not included in the module JAR |
+| NeoForge | 21.1.265 | Platform dependency; not included |
+| JEI | Modrinth `iv3KiVkE` (19.64.0.455) | Optional compile-only API; not included |
+| EMI | Modrinth `5sIPA1To` (1.1.24) | Optional compile-only API; not included |
+| JUnit Jupiter | 5.11.4 | Test dependency; not included |
+
+All upstream software, names and marks remain subject to their own terms. This notice grants no permission to redistribute them. Verify the exact candidate archive contains only intended module classes, resources and notices before any distribution. Incoming migration code requires its own provenance/rights review and applicable retained notices.
+
+Owner's MIT decision: [Standards #28](https://github.com/heatwaveqc/Tyr-Development-Standards/pull/28); attribution convention: [TMM LICENSE.md](https://github.com/heatwaveqc/Too-Much-Magic-Modpack/blob/main/LICENSE.md). This correction does not enable release staging, publication, dependency cutover or runtime testing.
