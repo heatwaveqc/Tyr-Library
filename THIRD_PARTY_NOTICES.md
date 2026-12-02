@@ -68,3 +68,7 @@ Original Tyr mechanics adapted from Progression fe5aad82ed5b9afabf8a2364dffe5bbe
 ## Bounded area scheduling and owned attribute projection (Library #4)
 
 Original Tyr mechanics adapted from Progression `b441e868a4b9a7c37e11df84b9318ff8761d4752`: foundation/AreaScheduler.java (e3deacfdd32491743053426798cea69bab35d319); foundation/AttributeProjectionPolicy.java (9f1701c2c541073965ac48af6e632d8be3fb2e1f); runtime/AttributeRuntime.java (124100a78952253d8d054e7d949ec50094d31238). Source and ownership boundaries documented in docs/attribute-and-area-contract.md. Retain original TMM MIT notice above. No AttributeCap or third-party adapted implementation moved in this pass.
+
+## Condition and comparison extraction (Library #4)
+
+From Tyr-Progression `ba4fa17b98247886db520217aaf61974c1c06da8`: Condition.java (35c43ba869a932abd8acff06be9a8169df21afde); Comparison.java (e41bcc5c6662c178bfa1f273619b29e52ece07f1); PlayerConditions.java (dfe4fb2b59321ef827ddba913c563c9136e149de); ContextConditions.java (0ebe98e9694d381534eb5ec3281d622763608082); ConditionSpec.java (56cf37fdf06eb453b51370456d8e64582609e8a9); EnvironmentalMath.java (1d4b6aa6dcca17d600dcbc727b20e6b5a7cb6bde). Condition, Comparison and PlayerConditions package-only relocations retain upstream Epiphany MIT headers, exact revision 1cbffb31ef4474fec73d66f1a888b4db27c4a71d, and bundled third_party_licenses/Epiphany.txt; original TMM modifications and MIT notice retained. NativeContextConditions and bounds/registry adapt original Tyr mechanics. See docs/condition-contract.md. No new third-party dependency.
