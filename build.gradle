@@ -8,9 +8,13 @@ base { archivesName = 'tyr_library' }
 java.toolchain.languageVersion = JavaLanguageVersion.of(21)
 neoForge {
     version = '21.1.265'
-    // Native contract tests need the same mapped Minecraft classes as production.
-    addModdingDependenciesTo sourceSets.test
     mods { tyr_library { sourceSet(sourceSets.main) } }
+    // Use ModDevGradle's NeoForge-aware JUnit launcher, not a bare JVM with mapped classes.
+    // Native registry fixtures need FML initialization; no server/world is launched.
+    unitTest {
+        enable()
+        testedMod = mods.tyr_library
+    }
 }
 repositories {
     mavenCentral()

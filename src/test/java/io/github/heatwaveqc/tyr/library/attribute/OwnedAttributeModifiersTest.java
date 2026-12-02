@@ -1,24 +1,16 @@
 package io.github.heatwaveqc.tyr.library.attribute;
 
 import java.util.Map;
-import net.minecraft.SharedConstants;
 import net.minecraft.core.Holder;
-import net.minecraft.server.Bootstrap;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.ai.attributes.AttributeInstance;
 import net.minecraft.world.entity.ai.attributes.AttributeModifier;
 import net.minecraft.world.entity.ai.attributes.RangedAttribute;
-import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;
 
 class OwnedAttributeModifiersTest {
     private static final AttributeModifier.Operation ADD=AttributeModifier.Operation.ADD_VALUE;
-    // Initialize vanilla registry state for native unit fixtures; no game/server launch.
-    @BeforeAll static void bootstrapNativeFixtures(){
-        SharedConstants.tryDetectVersion();
-        Bootstrap.bootStrap();
-    }
     private static ResourceLocation id(String path){return ResourceLocation.fromNamespaceAndPath("fixture",path);}
     private static AttributeInstance instance(){
         return new AttributeInstance(Holder.direct(new RangedAttribute("fixture.attribute",10,0,100)),ignored->{});
