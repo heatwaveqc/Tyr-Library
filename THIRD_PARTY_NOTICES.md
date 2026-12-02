@@ -23,3 +23,32 @@ The MIT grant applies to original Tyr Library software and associated documentat
 All upstream software, names and marks remain subject to their own terms. This notice grants no permission to redistribute them. Verify the exact candidate archive contains only intended module classes, resources and notices before any distribution. Incoming migration code requires its own provenance/rights review and applicable retained notices.
 
 Owner's MIT decision: [Standards #28](https://github.com/heatwaveqc/Tyr-Development-Standards/pull/28); attribution convention: [TMM LICENSE.md](https://github.com/heatwaveqc/Too-Much-Magic-Modpack/blob/main/LICENSE.md). This correction does not enable release staging, publication, dependency cutover or runtime testing.
+
+## Shared configuration extraction (Library #4)
+
+ConfigurationPublication.java and ConfigurationPublicationTest.java are package-only relocations from Too-Much-Magic-Modpack `compat/progression` at `e7caf21970fa4b8d0d7df9d9bb219ee4d53aa202`, source blobs `6247ad7f1b4e16b43c3808e5e99600c50fc87591` and `5473ae7e9a337881c5a526bd614d083d48c252f1`. RegistrationCatalog is new original implementation informed by the donor CapabilityRegistry pattern (blob `19d69fcc61554b2bd45d0956c19c01647828230b`), not third-party source. The Progression donor's notices do not identify these classes as imported upstream code. Preserve the original module's MIT grant below; no other donor code/assets are bundled. Review exact source and archive before distribution.
+
+```text
+MIT License
+
+Copyright (c) 2026 Too Much Magic contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+```
