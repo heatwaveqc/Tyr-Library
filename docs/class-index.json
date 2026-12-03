@@ -5538,8 +5538,254 @@
       "source_status": "current"
     },
     "heatwaveqc/Tyr-Prefab": {
-      "release": null,
-      "release_status": "no published version",
+      "release": {
+        "compiled": [
+          "io.github.heatwaveqc.tyr.prefab.CatalogManifest",
+          "io.github.heatwaveqc.tyr.prefab.CatalogManifest.House",
+          "io.github.heatwaveqc.tyr.prefab.CatalogManifest.Manifest",
+          "io.github.heatwaveqc.tyr.prefab.CatalogManifest.MineShaft",
+          "io.github.heatwaveqc.tyr.prefab.HouseCatalog",
+          "io.github.heatwaveqc.tyr.prefab.HouseCatalog.Entry",
+          "io.github.heatwaveqc.tyr.prefab.HouseCatalog.Snapshot",
+          "io.github.heatwaveqc.tyr.prefab.HouseSelection",
+          "io.github.heatwaveqc.tyr.prefab.NativeCatalogHouse",
+          "io.github.heatwaveqc.tyr.prefab.NativeMineShaft",
+          "io.github.heatwaveqc.tyr.prefab.PlacementProtection",
+          "io.github.heatwaveqc.tyr.prefab.SparseCatalogStructure",
+          "io.github.heatwaveqc.tyr.prefab.TyrPrefab",
+          "io.github.heatwaveqc.tyr.prefab.mixin.BuildingMethodsMixin",
+          "io.github.heatwaveqc.tyr.prefab.mixin.GuiHouseMixin",
+          "io.github.heatwaveqc.tyr.prefab.mixin.HouseConfigurationMixin"
+        ],
+        "jar_sha256": "dca47c3f59cbfbd54d9d5c35b8dd0e7e3a5c25d9c23441bbafe9ff068feaad7e",
+        "key": {
+          "assets": [
+            [
+              "SHA256SUMS",
+              825292380,
+              179,
+              "sha256:43d635a9124903a61f15d946448dfa47b39a54ff433065e954fe6650faba892f"
+            ],
+            [
+              "release-manifest.json",
+              825292377,
+              1777,
+              "sha256:e0ea8ad51256e9a7d200a690973cf73e6ecaa492a0c6ea50ac26483ddcb753bc"
+            ],
+            [
+              "tyr_prefab-0.1.0-dev.jar",
+              825292374,
+              35972,
+              "sha256:dca47c3f59cbfbd54d9d5c35b8dd0e7e3a5c25d9c23441bbafe9ff068feaad7e"
+            ]
+          ],
+          "id": 467205634,
+          "tag": "v0.1.0-dev"
+        },
+        "receipt": {
+          "attempt": 1,
+          "job": 143984793682,
+          "run": 47027756101
+        },
+        "sha": "691767f7a407fd32ca72c986c017e4a5d42d9959",
+        "snapshot": {
+          "blobs": {
+            "src/main/java/io/github/heatwaveqc/tyr/prefab/CatalogManifest.java": "1658d5b52ed715298895b9d846f7e86c6a19f57b",
+            "src/main/java/io/github/heatwaveqc/tyr/prefab/HouseCatalog.java": "a8e6650b19ef2cb696c09df05ba776f501286833",
+            "src/main/java/io/github/heatwaveqc/tyr/prefab/HouseSelection.java": "f091999b570a9f0a71bfbd3a4750b04d43067274",
+            "src/main/java/io/github/heatwaveqc/tyr/prefab/NativeCatalogHouse.java": "ed29d94a24f176d751a9dea1f4e9b8a6ce004cd7",
+            "src/main/java/io/github/heatwaveqc/tyr/prefab/NativeMineShaft.java": "7dd40306508fe159e63c1b7942960e09bc31a54c",
+            "src/main/java/io/github/heatwaveqc/tyr/prefab/PlacementProtection.java": "9868d83c29bec57bd752e68772f34b121424a90e",
+            "src/main/java/io/github/heatwaveqc/tyr/prefab/SparseCatalogStructure.java": "a36902f5a4d0ee2dccb22ac4275fc4aea7ace227",
+            "src/main/java/io/github/heatwaveqc/tyr/prefab/TyrPrefab.java": "335e049f6d0aecc1e75394ba237371a6bfb7f3e7",
+            "src/main/java/io/github/heatwaveqc/tyr/prefab/mixin/BuildingMethodsMixin.java": "61935964799329bace3f6b1e637f746c0e8dd690",
+            "src/main/java/io/github/heatwaveqc/tyr/prefab/mixin/GuiHouseMixin.java": "13bc0033f30aa33c0c3721e1b471fb24b6ff6628",
+            "src/main/java/io/github/heatwaveqc/tyr/prefab/mixin/HouseConfigurationMixin.java": "668f53c4f3233a63a36da49a5dee059f59455607"
+          },
+          "sha": "691767f7a407fd32ca72c986c017e4a5d42d9959",
+          "tree": "f56e898c17d6ee2086f60228fc3810e7d06aed89",
+          "types": [
+            {
+              "blob": "1658d5b52ed715298895b9d846f7e86c6a19f57b",
+              "contract": "Plain data contract, independent of Minecraft.",
+              "kind": "class",
+              "line": 6,
+              "members": "<init>, parse",
+              "name": "CatalogManifest",
+              "package": "io.github.heatwaveqc.tyr.prefab",
+              "path": "src/main/java/io/github/heatwaveqc/tyr/prefab/CatalogManifest.java",
+              "visibility": "public"
+            },
+            {
+              "blob": "1658d5b52ed715298895b9d846f7e86c6a19f57b",
+              "contract": "",
+              "kind": "record",
+              "line": 11,
+              "members": "",
+              "name": "CatalogManifest.House",
+              "package": "io.github.heatwaveqc.tyr.prefab",
+              "path": "src/main/java/io/github/heatwaveqc/tyr/prefab/CatalogManifest.java",
+              "visibility": "public"
+            },
+            {
+              "blob": "1658d5b52ed715298895b9d846f7e86c6a19f57b",
+              "contract": "",
+              "kind": "record",
+              "line": 24,
+              "members": "",
+              "name": "CatalogManifest.Manifest",
+              "package": "io.github.heatwaveqc.tyr.prefab",
+              "path": "src/main/java/io/github/heatwaveqc/tyr/prefab/CatalogManifest.java",
+              "visibility": "private"
+            },
+            {
+              "blob": "1658d5b52ed715298895b9d846f7e86c6a19f57b",
+              "contract": "Signed offsets relative to the authored catalog anchor, not absolute world coordinates.",
+              "kind": "record",
+              "line": 13,
+              "members": "bounded, valid",
+              "name": "CatalogManifest.MineShaft",
+              "package": "io.github.heatwaveqc.tyr.prefab",
+              "path": "src/main/java/io/github/heatwaveqc/tyr/prefab/CatalogManifest.java",
+              "visibility": "public"
+            },
+            {
+              "blob": "a8e6650b19ef2cb696c09df05ba776f501286833",
+              "contract": "Pack-owned, restart-loaded catalog; no client uploads or network-supplied paths.",
+              "kind": "class",
+              "line": 15,
+              "members": "<init>, entries, find, inflate, load, read",
+              "name": "HouseCatalog",
+              "package": "io.github.heatwaveqc.tyr.prefab",
+              "path": "src/main/java/io/github/heatwaveqc/tyr/prefab/HouseCatalog.java",
+              "visibility": "public"
+            },
+            {
+              "blob": "a8e6650b19ef2cb696c09df05ba776f501286833",
+              "contract": "",
+              "kind": "record",
+              "line": 20,
+              "members": "freshStructure",
+              "name": "HouseCatalog.Entry",
+              "package": "io.github.heatwaveqc.tyr.prefab",
+              "path": "src/main/java/io/github/heatwaveqc/tyr/prefab/HouseCatalog.java",
+              "visibility": "public"
+            },
+            {
+              "blob": "a8e6650b19ef2cb696c09df05ba776f501286833",
+              "contract": "",
+              "kind": "class",
+              "line": 29,
+              "members": "",
+              "name": "HouseCatalog.Snapshot",
+              "package": "io.github.heatwaveqc.tyr.prefab",
+              "path": "src/main/java/io/github/heatwaveqc/tyr/prefab/HouseCatalog.java",
+              "visibility": "private"
+            },
+            {
+              "blob": "f091999b570a9f0a71bfbd3a4750b04d43067274",
+              "contract": "Extra data on the native configuration, not an enum ordinal or a file path.",
+              "kind": "interface",
+              "line": 3,
+              "members": "tyrPrefab$digest, tyrPrefab$id, tyrPrefab$select",
+              "name": "HouseSelection",
+              "package": "io.github.heatwaveqc.tyr.prefab",
+              "path": "src/main/java/io/github/heatwaveqc/tyr/prefab/HouseSelection.java",
+              "visibility": "public"
+            },
+            {
+              "blob": "ed29d94a24f176d751a9dea1f4e9b8a6ce004cd7",
+              "contract": "Adapts authored Prefab Structure data to the stock HouseConfiguration return contract.",
+              "kind": "class",
+              "line": 20,
+              "members": "<init>, BuildStructure, checkBlock, checkOffset, checkPosition, reject",
+              "name": "NativeCatalogHouse",
+              "package": "io.github.heatwaveqc.tyr.prefab",
+              "path": "src/main/java/io/github/heatwaveqc/tyr/prefab/NativeCatalogHouse.java",
+              "visibility": "public"
+            },
+            {
+              "blob": "7dd40306508fe159e63c1b7942960e09bc31a54c",
+              "contract": "Geometry and permission preflight only.",
+              "kind": "record",
+              "line": 17,
+              "members": "build, chestEnabled, resolve, transform",
+              "name": "NativeMineShaft",
+              "package": "io.github.heatwaveqc.tyr.prefab",
+              "path": "src/main/java/io/github/heatwaveqc/tyr/prefab/NativeMineShaft.java",
+              "visibility": "public"
+            },
+            {
+              "blob": "9868d83c29bec57bd752e68772f34b121424a90e",
+              "contract": "Native Prefab checks non-air blocks; FTB Chunks also protects empty space.",
+              "kind": "class",
+              "line": 13,
+              "members": "check, claimAllows",
+              "name": "PlacementProtection",
+              "package": "io.github.heatwaveqc.tyr.prefab",
+              "path": "src/main/java/io/github/heatwaveqc/tyr/prefab/PlacementProtection.java",
+              "visibility": "public"
+            },
+            {
+              "blob": "a36902f5a4d0ee2dccb22ac4275fc4aea7ace227",
+              "contract": "Native Structure hooks only: clearing sparse templates must not erase omitted terrain.",
+              "kind": "class",
+              "line": 12,
+              "members": "BeforeBuilding, BlockShouldBeClearedDuringConstruction",
+              "name": "SparseCatalogStructure",
+              "package": "io.github.heatwaveqc.tyr.prefab",
+              "path": "src/main/java/io/github/heatwaveqc/tyr/prefab/SparseCatalogStructure.java",
+              "visibility": "public"
+            },
+            {
+              "blob": "335e049f6d0aecc1e75394ba237371a6bfb7f3e7",
+              "contract": "",
+              "kind": "class",
+              "line": 5,
+              "members": "",
+              "name": "TyrPrefab",
+              "package": "io.github.heatwaveqc.tyr.prefab",
+              "path": "src/main/java/io/github/heatwaveqc/tyr/prefab/TyrPrefab.java",
+              "visibility": "public"
+            },
+            {
+              "blob": "61935964799329bace3f6b1e637f746c0e8dd690",
+              "contract": "",
+              "kind": "class",
+              "line": 8,
+              "members": "tyrPrefab$shaftChest",
+              "name": "BuildingMethodsMixin",
+              "package": "io.github.heatwaveqc.tyr.prefab.mixin",
+              "path": "src/main/java/io/github/heatwaveqc/tyr/prefab/mixin/BuildingMethodsMixin.java",
+              "visibility": "public"
+            },
+            {
+              "blob": "13bc0033f30aa33c0c3721e1b471fb24b6ff6628",
+              "contract": "",
+              "kind": "class",
+              "line": 20,
+              "members": "<init>, tyrPrefab$authoredControls, tyrPrefab$cycle, tyrPrefab$labelLayout, tyrPrefab$layout, tyrPrefab$picture",
+              "name": "GuiHouseMixin",
+              "package": "io.github.heatwaveqc.tyr.prefab.mixin",
+              "path": "src/main/java/io/github/heatwaveqc/tyr/prefab/mixin/GuiHouseMixin.java",
+              "visibility": "public"
+            },
+            {
+              "blob": "668f53c4f3233a63a36da49a5dee059f59455607",
+              "contract": "",
+              "kind": "class",
+              "line": 20,
+              "members": "tyrPrefab$digest, tyrPrefab$guard, tyrPrefab$id, tyrPrefab$read, tyrPrefab$resolve, tyrPrefab$select",
+              "name": "HouseConfigurationMixin",
+              "package": "io.github.heatwaveqc.tyr.prefab.mixin",
+              "path": "src/main/java/io/github/heatwaveqc/tyr/prefab/mixin/HouseConfigurationMixin.java",
+              "visibility": "public"
+            }
+          ]
+        },
+        "version": "0.1.0-dev"
+      },
+      "release_status": "verified",
       "source": {
         "blobs": {
           "src/main/java/io/github/heatwaveqc/tyr/prefab/CatalogManifest.java": "1658d5b52ed715298895b9d846f7e86c6a19f57b",
@@ -5742,8 +5988,8 @@
       "release_status": "no published version",
       "source": {
         "blobs": {},
-        "sha": "59c2b2d71e313b677372246508271007230bc7e3",
-        "tree": "09dd2a9130fa7aa273f5375a414546c557705284",
+        "sha": "4777adf27f36756c3bda6593ddf678b7a0144b84",
+        "tree": "1c3645b5f52aef70946da98fa4c6609573b32a94",
         "types": []
       },
       "source_status": "no production declarations on main"
