@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.2.0 — shared foundation dependency release candidate
+
+- Shared configuration snapshot publication and typed registration catalog (previously source-integrated, not in v0.1.0).
+- Optional provider metadata, reflection and native physiology observations; exact-tick observation cache, live registry/tag evidence, protection guards.
+- Composable conditions and comparisons, native player/context predicates and selectors, bounded area execution and owned attribute reconciliation.
+- Timestamp/deadline cooldowns, synchronous invocation/completion scopes, immutable state projections and codecs, integer balance batches, measured payment evidence and receipt history.
+- NeoForge-aware JUnit environment; exact archive license bytes, native version and owned-class checks. Java 21, Minecraft 1.21.1, NeoForge 21.1.265; unchanged compile-only viewer pins. Includes retained TMM and Epiphany MIT notices.
+- First consumer: Progression #4; Economy #8 adopts shared provider metadata and configuration/registration. This is a development dependency release, not a claim of gameplay acceptance. Provider ABI/side/runtime, viewer matrix, actual downstream artifact-pin tests and pack acceptance remain pending. No product-specific path, XP, economy, persistence schema or pack cutover included.
+
 ## 0.1.0 — initial library release candidate
 
 - Public item discovery using mod-owned creative tab registration and explicit representative stacks.

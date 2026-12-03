@@ -18,6 +18,6 @@ jobs:
     permissions:
       contents: write
       actions: read
-    uses: heatwaveqc/Tyr-Development-Standards/.github/workflows/class-catalog.yml@1cafad7a1da016e8112dae976c39ac163993be99
+    uses: heatwaveqc/Tyr-Development-Standards/.github/workflows/class-catalog.yml@9c3ed832d0e4e1dc6bbeeed6b81a24c718dbcf8b
     with:
-      tooling_sha: 1cafad7a1da016e8112dae976c39ac163993be99
+      tooling_sha: 9c3ed832d0e4e1dc6bbeeed6b81a24c718dbcf8b

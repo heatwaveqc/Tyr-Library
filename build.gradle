@@ -1,14 +1,23 @@
+import java.util.Arrays
+import java.util.zip.ZipFile
+
 plugins {
     id 'java-library'
     id 'net.neoforged.moddev' version '2.0.148'
 }
 group = 'io.github.heatwaveqc.tyr'
-version = '0.1.0'
+version = '0.2.0'
 base { archivesName = 'tyr_library' }
 java.toolchain.languageVersion = JavaLanguageVersion.of(21)
 neoForge {
     version = '21.1.265'
     mods { tyr_library { sourceSet(sourceSets.main) } }
+    // Use ModDevGradle's NeoForge-aware JUnit launcher, not a bare JVM with mapped classes.
+    // Native registry fixtures need FML initialization; no server/world is launched.
+    unitTest {
+        enable()
+        testedMod = mods.tyr_library
+    }
 }
 repositories {
     mavenCentral()
@@ -20,10 +29,43 @@ dependencies {
     testImplementation 'org.junit.jupiter:junit-jupiter:5.11.4'
     testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
 }
-tasks.named('test', Test) { useJUnitPlatform() }
+tasks.named('test', Test) {
+    useJUnitPlatform()
+    testLogging { exceptionFormat = 'full' }
+}
 tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
 
 // Bundle applicable license and attribution in the standalone module archive.
 tasks.named('jar', Jar) {
     from('LICENSE', 'THIRD_PARTY_NOTICES.md')
+    from('third_party_licenses') { into 'third_party_licenses' }
 }
+
+// Verify actual archive bytes and prevent accidental shading of foreign classes.
+tasks.register('verifyModuleArchive') {
+    dependsOn tasks.named('jar')
+    doLast {
+        def artifact = tasks.named('jar', Jar).get().archiveFile.get().asFile
+        def notices = [file('LICENSE'), file('THIRD_PARTY_NOTICES.md')]
+        notices.addAll(fileTree('third_party_licenses').files)
+        new ZipFile(artifact).withCloseable { archive ->
+            notices.each { notice ->
+                def path = project.projectDir.toPath().relativize(notice.toPath()).toString().replace(File.separator, '/')
+                def entry = archive.getEntry(path)
+                if (entry == null || !Arrays.equals(notice.bytes, archive.getInputStream(entry).withCloseable { it.bytes })) {
+                    throw new GradleException("Missing or altered archive notice: " + path)
+                }
+            }
+            def metadata = archive.getEntry('META-INF/neoforge.mods.toml')
+            if (metadata == null || !archive.getInputStream(metadata).withCloseable { it.getText('UTF-8') }.readLines().contains('version="' + project.version + '"')) {
+                throw new GradleException('Native metadata version does not match project version')
+            }
+            def foreignClasses = archive.entries().findAll { it.name.endsWith('.class') && !it.name.startsWith('io/github/heatwaveqc/tyr/library/') }
+            if (!foreignClasses.isEmpty()) {
+                throw new GradleException('Unexpected foreign classes in module archive: ' + foreignClasses*.name)
+            }
+            logger.lifecycle("Verified module archive version, " + notices.size() + " exact notice files and owned class namespace: " + artifact.name)
+        }
+    }
+}
+tasks.named('check') { dependsOn tasks.named('verifyModuleArchive') }
