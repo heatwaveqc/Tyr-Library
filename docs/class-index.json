@@ -6240,7 +6240,6 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/AstralDarknessPolicy.java": "c34d698748308c82dcb9fa8315c8a65dd43cc739",
           "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/AttributeCap.java": "9cedd5703e2611986718e631c175d5a6de17b7ce",
           "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/AttributeProjectionPolicy.java": "fd58760857ef09243ba2eb7deda93e20d4890f61",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/AugmentState.java": "0185fd62f0469db67857ab3cbdd495f6d0ddce4e",
           "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/BlindnessOrdealPolicy.java": "157417cfefe0185dd374246e7691e19a46338353",
           "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/BlinkPolicy.java": "d534c687fba4448cfd4cab0c28fe42aaa9ba0324",
           "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/BloodCapacityPolicy.java": "7a68a963af3143a6188fe71f39e04e22435a8616",
@@ -6997,8 +6996,8 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/state/Track.java": "cead1314c3d5cc2b3523ae0c3422b4460ccc14b7",
           "src/main/java/io/github/heatwaveqc/tyr/progression/state/Wallet.java": "a79eeee87edee112f06ba108a8ce38d8b5758f52"
         },
-        "sha": "bfcdfd99180ea7e8fd4757a4beec58f1be1f3118",
-        "tree": "08277a9ba4c2a2f4e1b88fd49935b520ee5620e7",
+        "sha": "186df2a324f79d48c45b872a11c7efa452a5a98e",
+        "tree": "db988e175c89a663ff365f2a23e1b5662e82c9f3",
         "types": [
           {
             "blob": "e3ca45099424336de1305be2023c1e0ae2dee73e",
@@ -11343,17 +11342,6 @@
             "name": "AttributeProjectionPolicy.Contribution",
             "package": "io.github.heatwaveqc.tyr.progression.foundation",
             "path": "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/AttributeProjectionPolicy.java",
-            "visibility": "public"
-          },
-          {
-            "blob": "0185fd62f0469db67857ab3cbdd495f6d0ddce4e",
-            "contract": "Installation is distinct from activation; no mutation of a player ledger here.",
-            "kind": "enum",
-            "line": 10,
-            "members": "enabled, installed, toggle",
-            "name": "AugmentState",
-            "package": "io.github.heatwaveqc.tyr.progression.foundation",
-            "path": "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/AugmentState.java",
             "visibility": "public"
           },
           {
