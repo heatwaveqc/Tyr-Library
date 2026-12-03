@@ -22,3 +22,7 @@ Consumer declares tyr_library dependency only when versioned artifact published/
 
 ## Verification
 Gradle 8.14.3, JDK21: gradle check jar (module-only, no game launch). Pinned compile-only Modrinth version IDs JEI iv3KiVkE (19.64.0.455) and EMI 5sIPA1To (1.1.24). Full JARs not bundled. CI must establish API compilation; source inspections alone are not compilation. Runtime matrix: no viewers/server, JEI-only, EMI-only, both, TMRV, reload, hidden state, valid component stack, recipe source IDs and no duplicates. Publish only independently reviewed immutable versions after applicable rights and artifact checks. Consumers pin a reviewed source commit and matching versioned artifact; never build from a floating main reference.
+
+## Ecosystem class discovery
+
+The [central class index](https://github.com/heatwaveqc/Tyr-Library/blob/catalog/docs/CLASS-INDEX.md) is generated on the dedicated catalog branch from tracked main Java sources and verified immutable module releases, including Library itself. The [shared catalog contract](https://github.com/heatwaveqc/Tyr-Development-Standards/blob/main/docs/class-catalog.md) defines scope, freshness, source links and reuse checks. Catalog refresh runs every three hours, manually or after successful Library release verification; it does not create a binary or change dependency versions. Missing/stale coverage requires targeted source inspection.

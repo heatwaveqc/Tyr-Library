@@ -1,0 +1,23 @@
+name: Tyr class index reconciliation
+on:
+  schedule:
+    - cron: '17 */3 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/class-catalog.yml']
+  workflow_run:
+    workflows: ['Module release']
+    types: [completed]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  catalog:
+    if: github.repository == 'heatwaveqc/Tyr-Library' && github.ref == 'refs/heads/main' && (github.event_name != 'workflow_run' || (github.event.workflow_run.event == 'release' && github.event.workflow_run.conclusion == 'success'))
+    permissions:
+      contents: write
+      actions: read
+    uses: heatwaveqc/Tyr-Development-Standards/.github/workflows/class-catalog.yml@9c3ed832d0e4e1dc6bbeeed6b81a24c718dbcf8b
+    with:
+      tooling_sha: 9c3ed832d0e4e1dc6bbeeed6b81a24c718dbcf8b
