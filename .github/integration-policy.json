@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "repository": "heatwaveqc/Tyr-Library",
+  "default_branch": "main",
+  "targets": [
+    "main"
+  ],
+  "candidate_targets": [
+    "main"
+  ],
+  "packwiz_targets": [],
+  "dashboard_issue": 16,
+  "ledger_issue": 24,
+  "publishers": [
+    "heatwaveqc"
+  ],
+  "queue_workflow": "integration-inventory.yml",
+  "candidate_workflow": "module-ci.yml",
+  "receipt_policy": {
+    "main": {
+      "job": "module / verify",
+      "steps": [
+        "Checkout exact candidate",
+        "Verify checkout and toolchain selection",
+        "Compile, run module checks, build local JAR",
+        "Verify tests, JAR metadata and record artifact provenance",
+        "Retain verification evidence"
+      ],
+      "fields": [
+        "identity",
+        "freshness"
+      ]
+    }
+  },
+  "ordinary_policy": {
+    "main": {
+      "paths": [
+        "docs/native-integration-acceptance.md"
+      ],
+      "workflows": {
+        "module-ci.yml": {
+          "blob": "fd36ed323e9c96966c667895b7948a31c64629aa",
+          "jobs": [
+            "module / verify"
+          ],
+          "allowed_skipped": []
+        }
+      }
+    }
+  }
+}
