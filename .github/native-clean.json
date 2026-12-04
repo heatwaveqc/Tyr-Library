@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "mode": "shadow",
+  "repository": "heatwaveqc/Tyr-Library",
+  "target": "main",
+  "tooling_sha": "cdcb79e1dbd68929de0bd49c0c6af2f55e9be8f4",
+  "caller": "native-clean.yml",
+  "candidate_workflow_blob": "fd36ed323e9c96966c667895b7948a31c64629aa",
+  "allowed_paths": [
+    "docs/native-integration-acceptance.md"
+  ],
+  "integrator_ids": [
+    22598785
+  ],
+  "authorization": {
+    "mode": "issue-comment",
+    "issue_number": 24,
+    "issue_id": 6802901826,
+    "allowed_app_ids": [
+      null,
+      1144995
+    ]
+  },
+  "baseline": {
+    "ruleset_id": 28529235,
+    "verified_at": "2026-12-04T22:43:59Z",
+    "evidence": "https://github.com/heatwaveqc/Tyr-Library/issues/16#issuecomment-7426276194",
+    "no_bypass": true,
+    "rules": [
+      {
+        "type": "deletion"
+      },
+      {
+        "type": "non_fast_forward"
+      },
+      {
+        "type": "pull_request",
+        "parameters": {
+          "required_approving_review_count": 0,
+          "dismiss_stale_reviews_on_push": false,
+          "required_reviewers": [],
+          "require_code_owner_review": false,
+          "require_last_push_approval": false,
+          "required_review_thread_resolution": false,
+          "require_extra_approval_for_unattributed_changes": true,
+          "allowed_merge_methods": [
+            "merge",
+            "squash",
+            "rebase"
+          ]
+        }
+      },
+      {
+        "type": "required_status_checks",
+        "parameters": {
+          "strict_required_status_checks_policy": true,
+          "do_not_enforce_on_create": false,
+          "required_status_checks": [
+            {
+              "context": "module / verify",
+              "integration_id": 15368
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "ledger": {
+    "issue_number": 24,
+    "issue_id": 6802901826,
+    "writer_id": 41898282,
+    "app_ids": [
+      15368
+    ]
+  },
+  "allow_clean_advance": false,
+  "native_profile": {
+    "repository_id": 1479768009,
+    "gates": [
+      {
+        "workflow": "module-ci.yml",
+        "workflow_id": 437549996,
+        "workflow_blob": "fd36ed323e9c96966c667895b7948a31c64629aa",
+        "context": "module / verify",
+        "app_id": 15368,
+        "required_steps": [
+          "Checkout exact candidate",
+          "Verify checkout and toolchain selection",
+          "Compile, run module checks, build local JAR",
+          "Verify tests, JAR metadata and record artifact provenance",
+          "Retain verification evidence"
+        ],
+        "identity_format": "module-commit-v1"
+      }
+    ]
+  }
+}
