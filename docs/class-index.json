@@ -2,7 +2,7 @@
   "repositories": {
     "heatwaveqc/Creatures-of-the-Night": {
       "release": null,
-      "release_status": "no published version",
+      "release_status": "stale or unverified",
       "source": {
         "blobs": {},
         "sha": "4a86b8232ec80cb0a70bacad966bb5d2450616df",
@@ -13,7 +13,7 @@
     },
     "heatwaveqc/Dreadlands": {
       "release": null,
-      "release_status": "no published version",
+      "release_status": "stale or unverified",
       "source": {
         "blobs": {},
         "sha": "a3083ddf6c0e3bcfce533ffa477967edc5cb0b7f",
@@ -318,7 +318,7 @@
         },
         "version": "0.1.0-dev"
       },
-      "release_status": "verified",
+      "release_status": "stale or unverified",
       "source": {
         "blobs": {
           "src/main/java/io/github/heatwaveqc/tmm/friendship/FriendshipBlock.java": "e512b4a468ee5040dd63851cdc0bbce6dbea3753",
@@ -1121,7 +1121,7 @@
         },
         "version": "0.1.0-dev"
       },
-      "release_status": "verified",
+      "release_status": "stale or unverified",
       "source": {
         "blobs": {
           "src/main/java/io/github/heatwaveqc/traders/vengeance/TradersVengeance.java": "eb5624ed5cbf2023de6908cdc5f8cf935041a76c",
@@ -1161,8 +1161,8 @@
           "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/WantedRangedAttackGoal.java": "4a02d713ee8746eee6803e0f1739b130c87865ee",
           "src/main/java/io/github/heatwaveqc/traders/vengeance/state/TraderBlacklist.java": "659b2bb8e4d8c816aaaa799956f96a6d87009946"
         },
-        "sha": "33140d280fce12c077ec623186507bb273d4679b",
-        "tree": "789c3330079c57a681f39ecf38e6867e192d6b13",
+        "sha": "69f2f2465947c48405bc974891d866f3ca46483f",
+        "tree": "25a9c6ec487db66c7bdb39776475457a48f34087",
         "types": [
           {
             "blob": "eb5624ed5cbf2023de6908cdc5f8cf935041a76c",
@@ -1610,7 +1610,7 @@
     },
     "heatwaveqc/Tyr-Economy": {
       "release": null,
-      "release_status": "no published version",
+      "release_status": "stale or unverified",
       "source": {
         "blobs": {
           "src/main/java/io/github/heatwaveqc/tmm/economy/ApotheosisCharmPotionBridge.java": "bceb8c35a3cbd8780ccf83f8a7fbd3f1f37e69e0",
@@ -4150,7 +4150,7 @@
     },
     "heatwaveqc/Tyr-Horror": {
       "release": null,
-      "release_status": "no published version",
+      "release_status": "stale or unverified",
       "source": {
         "blobs": {},
         "sha": "a1b9bebe5cf24cae28dd6394b331e2138b765a65",
@@ -4936,8 +4936,8 @@
           "src/main/java/io/github/heatwaveqc/tyr/library/transaction/MeasuredPayment.java": "f442ef0fa1cef41fe5ba5d6c3304d6cc7066cd3b",
           "src/main/java/io/github/heatwaveqc/tyr/library/transaction/ReceiptHistory.java": "f6eefc9fff9ffe9c6f05e3894fb0c6a221542e6c"
         },
-        "sha": "680d17009b42c49d31e94d1f26da5734cc98c834",
-        "tree": "cda9cfc75826bb7e4b96014611d7150c642cc8a0",
+        "sha": "f4599e44ab9de106cf7f144133168236b70a0cfc",
+        "tree": "a67bcbfd594ac5e3ab8f91ea6be0408fb4c1c0da",
         "types": [
           {
             "blob": "c535e4d439aa9f454dd92ceb05a9cd1275ab8d96",
@@ -5785,7 +5785,7 @@
         },
         "version": "0.1.0-dev"
       },
-      "release_status": "verified",
+      "release_status": "stale or unverified",
       "source": {
         "blobs": {
           "src/main/java/io/github/heatwaveqc/tyr/prefab/CatalogManifest.java": "1658d5b52ed715298895b9d846f7e86c6a19f57b",
@@ -5985,7 +5985,7 @@
     },
     "heatwaveqc/Tyr-Progression": {
       "release": null,
-      "release_status": "no published version",
+      "release_status": "stale or unverified",
       "source": {
         "blobs": {
           "src/main/java/io/github/heatwaveqc/tmm/transformations/TransformationsMod.java": "e3ca45099424336de1305be2023c1e0ae2dee73e",
@@ -24823,7 +24823,7 @@
         },
         "version": "0.1.0-dev"
       },
-      "release_status": "verified",
+      "release_status": "stale or unverified",
       "source": {
         "blobs": {
           "src/main/java/io/github/heatwaveqc/tmm/worldgen/MinecraftBiomeLocator.java": "70671f705c805925eb30679e22327f0ee5e9430c",
