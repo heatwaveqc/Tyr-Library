@@ -2,7 +2,7 @@
   "repositories": {
     "heatwaveqc/Creatures-of-the-Night": {
       "release": null,
-      "release_status": "stale or unverified",
+      "release_status": "no published version",
       "source": {
         "blobs": {},
         "sha": "4a86b8232ec80cb0a70bacad966bb5d2450616df",
@@ -13,7 +13,7 @@
     },
     "heatwaveqc/Dreadlands": {
       "release": null,
-      "release_status": "stale or unverified",
+      "release_status": "no published version",
       "source": {
         "blobs": {},
         "sha": "a3083ddf6c0e3bcfce533ffa477967edc5cb0b7f",
@@ -318,7 +318,7 @@
         },
         "version": "0.1.0-dev"
       },
-      "release_status": "stale or unverified",
+      "release_status": "verified",
       "source": {
         "blobs": {
           "src/main/java/io/github/heatwaveqc/tmm/friendship/FriendshipBlock.java": "e512b4a468ee5040dd63851cdc0bbce6dbea3753",
@@ -333,8 +333,8 @@
           "src/main/java/io/github/heatwaveqc/tmm/friendship/FriendshipRuntime.java": "72ef72d48cddbc4c26ad85b23993b7a454f82da5",
           "src/main/java/io/github/heatwaveqc/tmm/friendship/SplashTransmission.java": "ae51a23638e98b2c5ecb661e426dad3a5d58bf58"
         },
-        "sha": "4c042eabb5bc1ca17c8880993655b1386079724a",
-        "tree": "655a1c539115e389e9cadb453d10ea15093e96af",
+        "sha": "ee48a0d383c7f5d1e320c6ab0aa1da5ddf8b262a",
+        "tree": "678a0b0b9b0d1feb0d847183014e270de6572a2f",
         "types": [
           {
             "blob": "e512b4a468ee5040dd63851cdc0bbce6dbea3753",
@@ -604,37 +604,37 @@
           "io.github.heatwaveqc.traders.vengeance.runtime.WantedRangedAttackGoal",
           "io.github.heatwaveqc.traders.vengeance.state.TraderBlacklist"
         ],
-        "jar_sha256": "723299805921111aa402765da394275ca52f9ea76a82cece11795e7c4f59418c",
+        "jar_sha256": "0cc4f741a63876c5d22ce6ba9632b7668ad4676b56479271143f24acfb224209",
         "key": {
           "assets": [
             [
               "SHA256SUMS",
-              825164574,
+              835066838,
               186,
-              "sha256:eaa84f78a7e601113500bb802a21ded50ba7ec074ca6841ca15d18a79c6df650"
+              "sha256:fd0ed1c9f131e3b19e6d72205dfb27e9fc784a6e99c967dd83c6e026fa89078e"
             ],
             [
               "release-manifest.json",
-              825164572,
+              835066837,
               1827,
-              "sha256:e0efee4c0b749302c686a4a8dc243e7b1178156b76c4c743480f9eb7b3b9c448"
+              "sha256:613dad5398eeb8422d2e000e6ff8dd96ec943285f817fd47e71ec53f3d594f33"
             ],
             [
-              "traders_vengeance-0.1.0-dev.jar",
-              825164571,
-              305585,
-              "sha256:723299805921111aa402765da394275ca52f9ea76a82cece11795e7c4f59418c"
+              "traders_vengeance-0.1.1-dev.jar",
+              835066839,
+              305586,
+              "sha256:0cc4f741a63876c5d22ce6ba9632b7668ad4676b56479271143f24acfb224209"
             ]
           ],
-          "id": 467177874,
-          "tag": "v0.1.0-dev"
+          "id": 469984058,
+          "tag": "v0.1.1-dev"
         },
         "receipt": {
           "attempt": 1,
-          "job": 143968797310,
-          "run": 47022917563
+          "job": 145528143515,
+          "run": 47473730013
         },
-        "sha": "6c1de8f0e8384c12ea5ec516ec6899415bc5dbb9",
+        "sha": "69f2f2465947c48405bc974891d866f3ca46483f",
         "snapshot": {
           "blobs": {
             "src/main/java/io/github/heatwaveqc/traders/vengeance/TradersVengeance.java": "eb5624ed5cbf2023de6908cdc5f8cf935041a76c",
@@ -674,8 +674,8 @@
             "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/WantedRangedAttackGoal.java": "4a02d713ee8746eee6803e0f1739b130c87865ee",
             "src/main/java/io/github/heatwaveqc/traders/vengeance/state/TraderBlacklist.java": "659b2bb8e4d8c816aaaa799956f96a6d87009946"
           },
-          "sha": "6c1de8f0e8384c12ea5ec516ec6899415bc5dbb9",
-          "tree": "bba4629e67290d6756ca2d9246a2ada984eed559",
+          "sha": "69f2f2465947c48405bc974891d866f3ca46483f",
+          "tree": "25a9c6ec487db66c7bdb39776475457a48f34087",
           "types": [
             {
               "blob": "eb5624ed5cbf2023de6908cdc5f8cf935041a76c",
@@ -1119,9 +1119,9 @@
             }
           ]
         },
-        "version": "0.1.0-dev"
+        "version": "0.1.1-dev"
       },
-      "release_status": "stale or unverified",
+      "release_status": "verified",
       "source": {
         "blobs": {
           "src/main/java/io/github/heatwaveqc/traders/vengeance/TradersVengeance.java": "eb5624ed5cbf2023de6908cdc5f8cf935041a76c",
@@ -1161,8 +1161,8 @@
           "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/WantedRangedAttackGoal.java": "4a02d713ee8746eee6803e0f1739b130c87865ee",
           "src/main/java/io/github/heatwaveqc/traders/vengeance/state/TraderBlacklist.java": "659b2bb8e4d8c816aaaa799956f96a6d87009946"
         },
-        "sha": "69f2f2465947c48405bc974891d866f3ca46483f",
-        "tree": "25a9c6ec487db66c7bdb39776475457a48f34087",
+        "sha": "808033d4e5a6a736ecb04620450097a64a8e1476",
+        "tree": "f19075746667269bda6dd445122ffb31098ee196",
         "types": [
           {
             "blob": "eb5624ed5cbf2023de6908cdc5f8cf935041a76c",
@@ -1610,7 +1610,7 @@
     },
     "heatwaveqc/Tyr-Economy": {
       "release": null,
-      "release_status": "stale or unverified",
+      "release_status": "no published version",
       "source": {
         "blobs": {
           "src/main/java/io/github/heatwaveqc/tmm/economy/ApotheosisCharmPotionBridge.java": "bceb8c35a3cbd8780ccf83f8a7fbd3f1f37e69e0",
@@ -4150,7 +4150,7 @@
     },
     "heatwaveqc/Tyr-Horror": {
       "release": null,
-      "release_status": "stale or unverified",
+      "release_status": "no published version",
       "source": {
         "blobs": {},
         "sha": "a1b9bebe5cf24cae28dd6394b331e2138b765a65",
@@ -4936,8 +4936,8 @@
           "src/main/java/io/github/heatwaveqc/tyr/library/transaction/MeasuredPayment.java": "f442ef0fa1cef41fe5ba5d6c3304d6cc7066cd3b",
           "src/main/java/io/github/heatwaveqc/tyr/library/transaction/ReceiptHistory.java": "f6eefc9fff9ffe9c6f05e3894fb0c6a221542e6c"
         },
-        "sha": "f4599e44ab9de106cf7f144133168236b70a0cfc",
-        "tree": "a67bcbfd594ac5e3ab8f91ea6be0408fb4c1c0da",
+        "sha": "d0c8973f8cf2aec0a006adb0b613fad2526d5e33",
+        "tree": "babd68232b69d4652610482083b726cd521fe62b",
         "types": [
           {
             "blob": "c535e4d439aa9f454dd92ceb05a9cd1275ab8d96",
@@ -5785,7 +5785,7 @@
         },
         "version": "0.1.0-dev"
       },
-      "release_status": "stale or unverified",
+      "release_status": "verified",
       "source": {
         "blobs": {
           "src/main/java/io/github/heatwaveqc/tyr/prefab/CatalogManifest.java": "1658d5b52ed715298895b9d846f7e86c6a19f57b",
@@ -5800,8 +5800,8 @@
           "src/main/java/io/github/heatwaveqc/tyr/prefab/mixin/GuiHouseMixin.java": "13bc0033f30aa33c0c3721e1b471fb24b6ff6628",
           "src/main/java/io/github/heatwaveqc/tyr/prefab/mixin/HouseConfigurationMixin.java": "668f53c4f3233a63a36da49a5dee059f59455607"
         },
-        "sha": "6eee7205c54c943a0745c55373a9910366ae098d",
-        "tree": "b11936129d6613449d716d4abb281bcac82e1baf",
+        "sha": "2a144f7621bbac77804bdd5f0c80c889393ebfef",
+        "tree": "74f81da1fd3b2c222075975e74115a51122eca1b",
         "types": [
           {
             "blob": "1658d5b52ed715298895b9d846f7e86c6a19f57b",
@@ -5985,7 +5985,7 @@
     },
     "heatwaveqc/Tyr-Progression": {
       "release": null,
-      "release_status": "stale or unverified",
+      "release_status": "no published version",
       "source": {
         "blobs": {
           "src/main/java/io/github/heatwaveqc/tmm/transformations/TransformationsMod.java": "e3ca45099424336de1305be2023c1e0ae2dee73e",
@@ -24063,37 +24063,37 @@
           "io.github.heatwaveqc.tyr.utilities.storage.StorageNestingPolicy.Destination",
           "io.github.heatwaveqc.tyr.utilities.storage.StorageNestingPolicy.Source"
         ],
-        "jar_sha256": "6c2a5bfc951d4b6d19dd6da9beb223e917dc2302df54d5fd51fe14ea2ee46f77",
+        "jar_sha256": "17917331a98dc7af078615974b185a2fa95ffd408fdebde917c6889e5a2cd860",
         "key": {
           "assets": [
             [
               "SHA256SUMS",
-              825240214,
+              835102992,
               183,
-              "sha256:45516e9a2979ac8159450436c3faebf1520915d65865c02cf389942fee762eb6"
+              "sha256:ff7b06a4f24550c25567461edbbc42c5b17cc76abc4fb347dff5fad403507e3c"
             ],
             [
               "release-manifest.json",
-              825240209,
+              835102989,
               1652,
-              "sha256:59b7c09955cca743f3629c33f7607f225ad6d68b35abbd2f46a6fca0b9adefb7"
+              "sha256:95382caeb3466f253c2e32c69a4dc33451b267eb215494a8d2d9db7bedf53d3b"
             ],
             [
-              "tmm_safe_spawn-0.1.0-dev.jar",
-              825240210,
-              97461,
-              "sha256:6c2a5bfc951d4b6d19dd6da9beb223e917dc2302df54d5fd51fe14ea2ee46f77"
+              "tmm_safe_spawn-0.1.1-dev.jar",
+              835102988,
+              97676,
+              "sha256:17917331a98dc7af078615974b185a2fa95ffd408fdebde917c6889e5a2cd860"
             ]
           ],
-          "id": 467194302,
-          "tag": "v0.1.0-dev"
+          "id": 469991587,
+          "tag": "v0.1.1-dev"
         },
         "receipt": {
           "attempt": 1,
-          "job": 143976723365,
-          "run": 47025337260
+          "job": 145531236044,
+          "run": 47474689532
         },
-        "sha": "422aa0862de6217ca80eb02d392a2f4611fb7c72",
+        "sha": "bd3f3a1fd8d754687d95d75264b70de9f8ada8d1",
         "snapshot": {
           "blobs": {
             "src/main/java/io/github/heatwaveqc/tmm/worldgen/MinecraftBiomeLocator.java": "70671f705c805925eb30679e22327f0ee5e9430c",
@@ -24106,7 +24106,7 @@
             "src/main/java/io/github/heatwaveqc/tmm/worldgen/SafeSpawnSearch.java": "5e17daefbf12b6129ff24f7c9e6e56a1f3b1e183",
             "src/main/java/io/github/heatwaveqc/tmm/worldgen/mixin/RestoreInfinityFluidPickerMixin.java": "2ec2c1e8dc4ba0fe30f68798f1603ac26a7b991c",
             "src/main/java/io/github/heatwaveqc/tyr/utilities/ApotheosisCharmPotionBridge.java": "0a9110d40bb8ecca5b51cd1a61dbac4e900abf5b",
-            "src/main/java/io/github/heatwaveqc/tyr/utilities/CaptureInstancePolicy.java": "23012d997547a567b96858a6d9c79a4d0eb850bf",
+            "src/main/java/io/github/heatwaveqc/tyr/utilities/CaptureInstancePolicy.java": "53f364e158bc375eaa8336f4886cdd8f20aa0573",
             "src/main/java/io/github/heatwaveqc/tyr/utilities/CapturingPolicy.java": "c6bc09d98ba69ef3a2e91afe0fd74b608a958493",
             "src/main/java/io/github/heatwaveqc/tyr/utilities/CharmPotionEligibility.java": "d458e4dd5b5d6139f514ab3f283e3c8c0cd92e3e",
             "src/main/java/io/github/heatwaveqc/tyr/utilities/CharmRepairEligibility.java": "adcdecf7121d5031f282aa75e23a17aeb040a6aa",
@@ -24116,12 +24116,12 @@
             "src/main/java/io/github/heatwaveqc/tyr/utilities/ProjectECharmRepairPolicy.java": "5370744ffd9bd5ae7e7f916f8ff0050da8834a88",
             "src/main/java/io/github/heatwaveqc/tyr/utilities/compat/GoetySoulAbsorberCapability.java": "1e800cd78abac63c87d32ef0b25668ceecd896e9",
             "src/main/java/io/github/heatwaveqc/tyr/utilities/compat/SingleItemInsertion.java": "f08455e89a1f1927a8ce397ae3e3dc2f1fc918b9",
-            "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/CaptureMixinPlugin.java": "7fc08758566b68c0047b98af5b0332e29141fdc0",
+            "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/CaptureMixinPlugin.java": "56fe814b7fabc5d8cc77d27dc60ec26ac90a03aa",
             "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/CharmsMixinPlugin.java": "4874b81ad8610603401c1020f3162b39e6697c29",
             "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/ExactProviderMixinPlugin.java": "6e7088fa9441bb3dad3da64c9c343ad299aa277a",
-            "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/FlasksMixinPlugin.java": "06288089554b7044140871a58ea03e3b8578355f",
+            "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/FlasksMixinPlugin.java": "bee5e851436df517b7a38d3ddbc181ad27e89d84",
             "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/QshopMixinPlugin.java": "ec93f2da45f132c85b2b98fb43c2e495895e4c89",
-            "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/StorageMixinPlugin.java": "ffbc8678b0a77cb6ac5194e4be7e5eba52ff2253",
+            "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/StorageMixinPlugin.java": "dd9a5511356e990f4829940fdc522cce6bb461aa",
             "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/ApotheosisPotionCharmEligibilityMixin.java": "aaf5e4ada3e428e0467b1f9bcc9645270f5b030b",
             "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/ApotheosisPotionCharmRecipeMixin.java": "4ebe0de7ed8ace9ac3b82bfd3e2e02f8757f8ed5",
             "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/EvilCraftRandomSpiritMixin.java": "1987d5ec4d2a46c8ac3c1ca6ab818c175a22f8d0",
@@ -24145,8 +24145,8 @@
             "src/main/java/io/github/heatwaveqc/tyr/utilities/storage/PortableStorageSafety.java": "6843f9f53171e67040639c352343a9b73c601932",
             "src/main/java/io/github/heatwaveqc/tyr/utilities/storage/StorageNestingPolicy.java": "075c59bcd0d5ed76b5ee282eed8b88e2c6db5ba5"
           },
-          "sha": "422aa0862de6217ca80eb02d392a2f4611fb7c72",
-          "tree": "8e54c72418b4bc9c706b22e1ab3beece7cbc63d7",
+          "sha": "bd3f3a1fd8d754687d95d75264b70de9f8ada8d1",
+          "tree": "0c48a65299bcf5157f704100b52c94b4d84198e0",
           "types": [
             {
               "blob": "70671f705c805925eb30679e22327f0ee5e9430c",
@@ -24369,11 +24369,11 @@
               "visibility": "public"
             },
             {
-              "blob": "23012d997547a567b96858a6d9c79a4d0eb850bf",
+              "blob": "53f364e158bc375eaa8336f4886cdd8f20aa0573",
               "contract": "Capture and charm restrictions only; never intercept actual entity spawning, death, or loot generally.",
               "kind": "class",
-              "line": 9,
-              "members": "<init>, denyCharm, denyForeman, denyFragmentEgg, reviewedNeoVersion",
+              "line": 10,
+              "members": "<init>, denyCharm, denyForeman, denyFragmentEgg, denyReviewedForeman, reviewedNeoVersion",
               "name": "CaptureInstancePolicy",
               "package": "io.github.heatwaveqc.tyr.utilities",
               "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/CaptureInstancePolicy.java",
@@ -24490,7 +24490,7 @@
               "visibility": "package"
             },
             {
-              "blob": "7fc08758566b68c0047b98af5b0332e29141fdc0",
+              "blob": "56fe814b7fabc5d8cc77d27dc60ec26ac90a03aa",
               "contract": "",
               "kind": "class",
               "line": 3,
@@ -24523,7 +24523,7 @@
               "visibility": "public"
             },
             {
-              "blob": "06288089554b7044140871a58ea03e3b8578355f",
+              "blob": "bee5e851436df517b7a38d3ddbc181ad27e89d84",
               "contract": "",
               "kind": "class",
               "line": 3,
@@ -24545,7 +24545,7 @@
               "visibility": "public"
             },
             {
-              "blob": "ffbc8678b0a77cb6ac5194e4be7e5eba52ff2253",
+              "blob": "dd9a5511356e990f4829940fdc522cce6bb461aa",
               "contract": "",
               "kind": "class",
               "line": 3,
@@ -24821,9 +24821,9 @@
             }
           ]
         },
-        "version": "0.1.0-dev"
+        "version": "0.1.1-dev"
       },
-      "release_status": "stale or unverified",
+      "release_status": "verified",
       "source": {
         "blobs": {
           "src/main/java/io/github/heatwaveqc/tmm/worldgen/MinecraftBiomeLocator.java": "70671f705c805925eb30679e22327f0ee5e9430c",
@@ -24836,7 +24836,7 @@
           "src/main/java/io/github/heatwaveqc/tmm/worldgen/SafeSpawnSearch.java": "5e17daefbf12b6129ff24f7c9e6e56a1f3b1e183",
           "src/main/java/io/github/heatwaveqc/tmm/worldgen/mixin/RestoreInfinityFluidPickerMixin.java": "2ec2c1e8dc4ba0fe30f68798f1603ac26a7b991c",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/ApotheosisCharmPotionBridge.java": "0a9110d40bb8ecca5b51cd1a61dbac4e900abf5b",
-          "src/main/java/io/github/heatwaveqc/tyr/utilities/CaptureInstancePolicy.java": "23012d997547a567b96858a6d9c79a4d0eb850bf",
+          "src/main/java/io/github/heatwaveqc/tyr/utilities/CaptureInstancePolicy.java": "53f364e158bc375eaa8336f4886cdd8f20aa0573",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/CapturingPolicy.java": "c6bc09d98ba69ef3a2e91afe0fd74b608a958493",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/CharmPotionEligibility.java": "d458e4dd5b5d6139f514ab3f283e3c8c0cd92e3e",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/CharmRepairEligibility.java": "adcdecf7121d5031f282aa75e23a17aeb040a6aa",
@@ -24846,12 +24846,12 @@
           "src/main/java/io/github/heatwaveqc/tyr/utilities/ProjectECharmRepairPolicy.java": "5370744ffd9bd5ae7e7f916f8ff0050da8834a88",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compat/GoetySoulAbsorberCapability.java": "1e800cd78abac63c87d32ef0b25668ceecd896e9",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compat/SingleItemInsertion.java": "f08455e89a1f1927a8ce397ae3e3dc2f1fc918b9",
-          "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/CaptureMixinPlugin.java": "7fc08758566b68c0047b98af5b0332e29141fdc0",
+          "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/CaptureMixinPlugin.java": "56fe814b7fabc5d8cc77d27dc60ec26ac90a03aa",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/CharmsMixinPlugin.java": "4874b81ad8610603401c1020f3162b39e6697c29",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/ExactProviderMixinPlugin.java": "6e7088fa9441bb3dad3da64c9c343ad299aa277a",
-          "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/FlasksMixinPlugin.java": "06288089554b7044140871a58ea03e3b8578355f",
+          "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/FlasksMixinPlugin.java": "bee5e851436df517b7a38d3ddbc181ad27e89d84",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/QshopMixinPlugin.java": "ec93f2da45f132c85b2b98fb43c2e495895e4c89",
-          "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/StorageMixinPlugin.java": "ffbc8678b0a77cb6ac5194e4be7e5eba52ff2253",
+          "src/main/java/io/github/heatwaveqc/tyr/utilities/compatgate/StorageMixinPlugin.java": "dd9a5511356e990f4829940fdc522cce6bb461aa",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/ApotheosisPotionCharmEligibilityMixin.java": "aaf5e4ada3e428e0467b1f9bcc9645270f5b030b",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/ApotheosisPotionCharmRecipeMixin.java": "4ebe0de7ed8ace9ac3b82bfd3e2e02f8757f8ed5",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/EvilCraftRandomSpiritMixin.java": "1987d5ec4d2a46c8ac3c1ca6ab818c175a22f8d0",
@@ -24875,8 +24875,8 @@
           "src/main/java/io/github/heatwaveqc/tyr/utilities/storage/PortableStorageSafety.java": "6843f9f53171e67040639c352343a9b73c601932",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/storage/StorageNestingPolicy.java": "075c59bcd0d5ed76b5ee282eed8b88e2c6db5ba5"
         },
-        "sha": "df6eb73af5cbc39af26efe2ce3d1d3ba0f0f7bca",
-        "tree": "b2fb22003edc21f4af4535ab1b7ddd556eddb99e",
+        "sha": "f884fc9a051c9f237c6b5cfeb5a5308b442d2272",
+        "tree": "76ba1e2fecea730ed404afb0ce9bdb5bdb3bda44",
         "types": [
           {
             "blob": "70671f705c805925eb30679e22327f0ee5e9430c",
@@ -25099,11 +25099,11 @@
             "visibility": "public"
           },
           {
-            "blob": "23012d997547a567b96858a6d9c79a4d0eb850bf",
+            "blob": "53f364e158bc375eaa8336f4886cdd8f20aa0573",
             "contract": "Capture and charm restrictions only; never intercept actual entity spawning, death, or loot generally.",
             "kind": "class",
-            "line": 9,
-            "members": "<init>, denyCharm, denyForeman, denyFragmentEgg, reviewedNeoVersion",
+            "line": 10,
+            "members": "<init>, denyCharm, denyForeman, denyFragmentEgg, denyReviewedForeman, reviewedNeoVersion",
             "name": "CaptureInstancePolicy",
             "package": "io.github.heatwaveqc.tyr.utilities",
             "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/CaptureInstancePolicy.java",
@@ -25220,7 +25220,7 @@
             "visibility": "package"
           },
           {
-            "blob": "7fc08758566b68c0047b98af5b0332e29141fdc0",
+            "blob": "56fe814b7fabc5d8cc77d27dc60ec26ac90a03aa",
             "contract": "",
             "kind": "class",
             "line": 3,
@@ -25253,7 +25253,7 @@
             "visibility": "public"
           },
           {
-            "blob": "06288089554b7044140871a58ea03e3b8578355f",
+            "blob": "bee5e851436df517b7a38d3ddbc181ad27e89d84",
             "contract": "",
             "kind": "class",
             "line": 3,
@@ -25275,7 +25275,7 @@
             "visibility": "public"
           },
           {
-            "blob": "ffbc8678b0a77cb6ac5194e4be7e5eba52ff2253",
+            "blob": "dd9a5511356e990f4829940fdc522cce6bb461aa",
             "contract": "",
             "kind": "class",
             "line": 3,
