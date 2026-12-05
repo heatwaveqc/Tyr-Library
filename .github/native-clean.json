@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "mode": "shadow",
+  "mode": "native",
   "repository": "heatwaveqc/Tyr-Library",
   "target": "main",
   "tooling_sha": "d45fed5b3b96b9ad993ba90de9e62097e9dcab15",
