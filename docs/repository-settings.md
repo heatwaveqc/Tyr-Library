@@ -4,7 +4,7 @@ Canonical local nonsecret administrative readback for `heatwaveqc/Tyr-Library`. 
 
 ## Verified scalar settings
 
-`TYR_NATIVE_INTEGRATION_ENABLED` is verified **unset** (null below), not an unknown value: authenticated direct GET returned 404 and the successful complete repository-variable inventory omitted it. Unset is a disabled state under the reviewed installation contract. No settings were changed during this readback. No environment variable scope was changed or inferred. Release enablement and secret values are outside this snapshot.
+The owner confirmed repository variable `TYR_NATIVE_INTEGRATION_ENABLED` is set to literal **true** via GitHub UI, recorded at 2026-12-05T03:20:04Z in [the activation readback](https://github.com/heatwaveqc/Tyr-Library/issues/16#issuecomment-7430976074). The connector cannot independently read the privileged variable endpoint; the actual hosted execute entrypoint must corroborate the value before any native grant. All other scalar receipts retain their original verification times. No other setting change was requested or reported. Release enablement and secret values are outside this snapshot.
 
 <!-- tyr-settings:begin -->
 ```json
@@ -50,12 +50,12 @@ Canonical local nonsecret administrative readback for `heatwaveqc/Tyr-Library`. 
     },
     "actions.variable.TYR_NATIVE_INTEGRATION_ENABLED": {
       "authorization": "https://github.com/heatwaveqc/Tyr-Development-Standards/issues/103",
-      "evidence": "https://github.com/heatwaveqc/Tyr-Library/issues/16#issuecomment-7426276194",
+      "evidence": "https://github.com/heatwaveqc/Tyr-Library/issues/16#issuecomment-7430976074",
       "kind": "nonsecret",
-      "value": null,
-      "verified_at": "2026-12-04T22:43:59Z",
+      "value": "true",
+      "verified_at": "2026-12-05T03:20:04Z",
       "verified_by": "heatwaveqc",
-      "workstream": "Codex Standards #103 administrative rollout"
+      "workstream": "Owner UI activation readback; Library #16 / Standards #103"
     },
     "repository.allow_auto_merge": {
       "authorization": "https://github.com/heatwaveqc/Tyr-Development-Standards/issues/103",
@@ -93,7 +93,7 @@ Canonical local nonsecret administrative readback for `heatwaveqc/Tyr-Library`. 
 
 - Repository numeric ID: `1479768009`; trusted default: `main`; intended integration target: `main`.
 - Default source at capture: `4fc7766aaa17ec490352859fb3cc17472f47055e`. This is historical provenance, not an expected future branch tip.
-- Governance: `613440fc962af4b7649c81b0d2ac270ef9634b84`. Executable adoption pin: `cdcb79e1dbd68929de0bd49c0c6af2f55e9be8f4`; no floating executable ref.
+- Governance at initial capture: `613440fc962af4b7649c81b0d2ac270ef9634b84`. Current reviewed executable adoption pin: `d45fed5b3b96b9ad993ba90de9e62097e9dcab15`; no floating executable ref.
 - Verified native required contexts/apps: `[{"context": "module / verify", "integration_id": 15368}]`.
 - Native ruleset/effective-rule GETs were performed with owner authority; ordinary runner omission is not empty/no-bypass proof. Runtime must follow the accepted baseline-and-native-enforcement contract.
 
@@ -156,6 +156,6 @@ Observed successful [run 47025918101](https://github.com/heatwaveqc/Tyr-Library/
 
 ## Adoption disposition
 
-Protection baseline and disabled scalar settings are available for local integrator review. Exact path scope, local control/ledger issue number and numeric ID, QA map, integrator identities, ordinary receipt compatibility and shadow/native hosted acceptance remain required.
+Protection baseline preserved. Local control/ledger #24 and fixture-only scope are installed; hosted shadow startup, exact candidate receipt, missing-authorization hold and test-grant revocation passed. Native opt-in is owner-confirmed; hosted execution and final transaction acceptance remain required.
 
-No caller, native config, grant, build, gameplay or release acceptance is asserted. No automated stale-head advancement. Local integration writer owns adoption and any separately reviewed activation; recheck settings/policy and reconcile this mirror on actual changes. [Shared installation contract](https://github.com/heatwaveqc/Tyr-Development-Standards/blob/613440fc962af4b7649c81b0d2ac270ef9634b84/docs/integration-consumer-installation.md). Existing local settings checklists and stricter authority remain in force.
+No native protected merge, build, gameplay or release acceptance is asserted. No automated stale-head advancement. Local integration writer owns adoption and any separately reviewed activation; recheck settings/policy and reconcile this mirror on actual changes. [Shared installation contract](https://github.com/heatwaveqc/Tyr-Development-Standards/blob/613440fc962af4b7649c81b0d2ac270ef9634b84/docs/integration-consumer-installation.md). Existing local settings checklists and stricter authority remain in force.
