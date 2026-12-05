@@ -333,8 +333,8 @@
           "src/main/java/io/github/heatwaveqc/tmm/friendship/FriendshipRuntime.java": "72ef72d48cddbc4c26ad85b23993b7a454f82da5",
           "src/main/java/io/github/heatwaveqc/tmm/friendship/SplashTransmission.java": "ae51a23638e98b2c5ecb661e426dad3a5d58bf58"
         },
-        "sha": "819bf09c88a081f321719d4a81f4246393c5b674",
-        "tree": "4bbd5fa4bb28384d88696b2b39ae7bdbcd9f938b",
+        "sha": "4c042eabb5bc1ca17c8880993655b1386079724a",
+        "tree": "655a1c539115e389e9cadb453d10ea15093e96af",
         "types": [
           {
             "blob": "e512b4a468ee5040dd63851cdc0bbce6dbea3753",
@@ -1161,8 +1161,8 @@
           "src/main/java/io/github/heatwaveqc/traders/vengeance/runtime/WantedRangedAttackGoal.java": "4a02d713ee8746eee6803e0f1739b130c87865ee",
           "src/main/java/io/github/heatwaveqc/traders/vengeance/state/TraderBlacklist.java": "659b2bb8e4d8c816aaaa799956f96a6d87009946"
         },
-        "sha": "6c1de8f0e8384c12ea5ec516ec6899415bc5dbb9",
-        "tree": "bba4629e67290d6756ca2d9246a2ada984eed559",
+        "sha": "33140d280fce12c077ec623186507bb273d4679b",
+        "tree": "789c3330079c57a681f39ecf38e6867e192d6b13",
         "types": [
           {
             "blob": "eb5624ed5cbf2023de6908cdc5f8cf935041a76c",
@@ -1787,8 +1787,8 @@
           "src/main/java/io/github/heatwaveqc/tmm/economy/valuation/UpgradeProjection.java": "00412386c14c57fe98e81bfe8488351ce19cc012",
           "src/main/java/io/github/heatwaveqc/tmm/economy/valuation/UpgradeResourceEmc.java": "ce1a60bfe49590f6e665973d41d3daee0d441b27"
         },
-        "sha": "3bec19fc66ae17bd9699044bc1765e99fa6d94b3",
-        "tree": "a112010e5c9a354d7360e290ba95cdff84587c90",
+        "sha": "c89b1763cb0807ececebb669131059284923b0dd",
+        "tree": "75ee31f78bcdec86ff30c3ef0209ecbbddda431d",
         "types": [
           {
             "blob": "bceb8c35a3cbd8780ccf83f8a7fbd3f1f37e69e0",
@@ -4936,8 +4936,8 @@
           "src/main/java/io/github/heatwaveqc/tyr/library/transaction/MeasuredPayment.java": "f442ef0fa1cef41fe5ba5d6c3304d6cc7066cd3b",
           "src/main/java/io/github/heatwaveqc/tyr/library/transaction/ReceiptHistory.java": "f6eefc9fff9ffe9c6f05e3894fb0c6a221542e6c"
         },
-        "sha": "4fc7766aaa17ec490352859fb3cc17472f47055e",
-        "tree": "e14dd9866c2d746521dc3d5ec88fe24d5861ce7b",
+        "sha": "680d17009b42c49d31e94d1f26da5734cc98c834",
+        "tree": "cda9cfc75826bb7e4b96014611d7150c642cc8a0",
         "types": [
           {
             "blob": "c535e4d439aa9f454dd92ceb05a9cd1275ab8d96",
@@ -5800,8 +5800,8 @@
           "src/main/java/io/github/heatwaveqc/tyr/prefab/mixin/GuiHouseMixin.java": "13bc0033f30aa33c0c3721e1b471fb24b6ff6628",
           "src/main/java/io/github/heatwaveqc/tyr/prefab/mixin/HouseConfigurationMixin.java": "668f53c4f3233a63a36da49a5dee059f59455607"
         },
-        "sha": "691767f7a407fd32ca72c986c017e4a5d42d9959",
-        "tree": "f56e898c17d6ee2086f60228fc3810e7d06aed89",
+        "sha": "6eee7205c54c943a0745c55373a9910366ae098d",
+        "tree": "b11936129d6613449d716d4abb281bcac82e1baf",
         "types": [
           {
             "blob": "1658d5b52ed715298895b9d846f7e86c6a19f57b",
@@ -6996,8 +6996,8 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/state/Track.java": "cead1314c3d5cc2b3523ae0c3422b4460ccc14b7",
           "src/main/java/io/github/heatwaveqc/tyr/progression/state/Wallet.java": "a79eeee87edee112f06ba108a8ce38d8b5758f52"
         },
-        "sha": "186df2a324f79d48c45b872a11c7efa452a5a98e",
-        "tree": "db988e175c89a663ff365f2a23e1b5662e82c9f3",
+        "sha": "759265105c35c8511fe7fefb68b4f9b8a1f1393d",
+        "tree": "b49c6adaeab37049d187017fdb1e506b527f193e",
         "types": [
           {
             "blob": "e3ca45099424336de1305be2023c1e0ae2dee73e",
@@ -24875,8 +24875,8 @@
           "src/main/java/io/github/heatwaveqc/tyr/utilities/storage/PortableStorageSafety.java": "6843f9f53171e67040639c352343a9b73c601932",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/storage/StorageNestingPolicy.java": "075c59bcd0d5ed76b5ee282eed8b88e2c6db5ba5"
         },
-        "sha": "422aa0862de6217ca80eb02d392a2f4611fb7c72",
-        "tree": "8e54c72418b4bc9c706b22e1ab3beece7cbc63d7",
+        "sha": "df6eb73af5cbc39af26efe2ce3d1d3ba0f0f7bca",
+        "tree": "b2fb22003edc21f4af4535ab1b7ddd556eddb99e",
         "types": [
           {
             "blob": "70671f705c805925eb30679e22327f0ee5e9430c",
