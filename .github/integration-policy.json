@@ -1,23 +1,36 @@
 {
-  "schema": 1,
-  "repository": "heatwaveqc/Tyr-Library",
-  "default_branch": "main",
-  "targets": [
-    "main"
-  ],
   "candidate_targets": [
     "main"
   ],
-  "packwiz_targets": [],
+  "candidate_workflow": "module-ci.yml",
   "dashboard_issue": 16,
+  "default_branch": "main",
   "ledger_issue": 24,
+  "ordinary_policy": {
+    "main": {
+      "scope": "production-v1",
+      "workflows": {
+        "module-ci.yml": {
+          "allowed_skipped": [],
+          "blob": "fd36ed323e9c96966c667895b7948a31c64629aa",
+          "jobs": [
+            "module / verify"
+          ]
+        }
+      }
+    }
+  },
+  "packwiz_targets": [],
   "publishers": [
     "heatwaveqc"
   ],
   "queue_workflow": "integration-inventory.yml",
-  "candidate_workflow": "module-ci.yml",
   "receipt_policy": {
     "main": {
+      "fields": [
+        "identity",
+        "freshness"
+      ],
       "job": "module / verify",
       "steps": [
         "Checkout exact candidate",
@@ -25,27 +38,12 @@
         "Compile, run module checks, build local JAR",
         "Verify tests, JAR metadata and record artifact provenance",
         "Retain verification evidence"
-      ],
-      "fields": [
-        "identity",
-        "freshness"
       ]
     }
   },
-  "ordinary_policy": {
-    "main": {
-      "paths": [
-        "docs/native-integration-acceptance.md"
-      ],
-      "workflows": {
-        "module-ci.yml": {
-          "blob": "fd36ed323e9c96966c667895b7948a31c64629aa",
-          "jobs": [
-            "module / verify"
-          ],
-          "allowed_skipped": []
-        }
-      }
-    }
-  }
+  "repository": "heatwaveqc/Tyr-Library",
+  "schema": 1,
+  "targets": [
+    "main"
+  ]
 }
