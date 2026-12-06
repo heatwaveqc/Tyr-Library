@@ -54,7 +54,7 @@
     "verified_at": "2026-12-05T19:03:35Z"
   },
   "caller": "native-clean.yml",
-  "candidate_workflow_blob": "fd36ed323e9c96966c667895b7948a31c64629aa",
+  "candidate_workflow_blob": "3fb6c493f09d7db167b77455f8dadc6d3dd63538",
   "integrator_ids": [
     22598785
   ],
@@ -81,7 +81,7 @@
           "Retain verification evidence"
         ],
         "workflow": "module-ci.yml",
-        "workflow_blob": "fd36ed323e9c96966c667895b7948a31c64629aa",
+        "workflow_blob": "3fb6c493f09d7db167b77455f8dadc6d3dd63538",
         "workflow_id": 437549996
       }
     ],
