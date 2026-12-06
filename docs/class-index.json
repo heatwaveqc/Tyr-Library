@@ -10071,8 +10071,8 @@
           "src/main/java/io/github/heatwaveqc/tyr/library/transaction/MeasuredPayment.java": "f442ef0fa1cef41fe5ba5d6c3304d6cc7066cd3b",
           "src/main/java/io/github/heatwaveqc/tyr/library/transaction/ReceiptHistory.java": "f6eefc9fff9ffe9c6f05e3894fb0c6a221542e6c"
         },
-        "sha": "a06aabce6abbe325dbff8dbfad762f1403b40825",
-        "tree": "ffb68b5e84995e36ccb10582abc23029c9ae1e27",
+        "sha": "687f046ce7c5ac4ab5b8d5bb971ec0e4384c7032",
+        "tree": "09fb6d7054969677dea0a76cd5a459c1df0fbe33",
         "types": [
           {
             "blob": "c535e4d439aa9f454dd92ceb05a9cd1275ab8d96",
@@ -28796,39 +28796,42 @@
           "io.github.heatwaveqc.tyr.utilities.storage.PortableStorageSafety",
           "io.github.heatwaveqc.tyr.utilities.storage.StorageNestingPolicy",
           "io.github.heatwaveqc.tyr.utilities.storage.StorageNestingPolicy.Destination",
-          "io.github.heatwaveqc.tyr.utilities.storage.StorageNestingPolicy.Source"
+          "io.github.heatwaveqc.tyr.utilities.storage.StorageNestingPolicy.Source",
+          "io.github.heatwaveqc.tyr.utilities.worldgen.InfinityRouter",
+          "io.github.heatwaveqc.tyr.utilities.worldgen.InfinityRouterPack",
+          "io.github.heatwaveqc.tyr.utilities.worldgen.InfinityRouterPack.MemoryResources"
         ],
-        "jar_sha256": "17917331a98dc7af078615974b185a2fa95ffd408fdebde917c6889e5a2cd860",
+        "jar_sha256": "573266333d9d4cba3d1a193e9af10946116a7062983c10d78c56100cba5a4b65",
         "key": {
           "assets": [
             [
               "SHA256SUMS",
-              835102992,
+              838368720,
               183,
-              "sha256:ff7b06a4f24550c25567461edbbc42c5b17cc76abc4fb347dff5fad403507e3c"
+              "sha256:92c8eed0f27fe0186b0866a4772bec4b4ddc4216f8be464b2f20cc86c7629c2f"
             ],
             [
               "release-manifest.json",
-              835102989,
-              1652,
-              "sha256:95382caeb3466f253c2e32c69a4dc33451b267eb215494a8d2d9db7bedf53d3b"
+              838368714,
+              1653,
+              "sha256:edf8b91b067e10c3ba09946069dda7fd85d304494ddec760d41828b59c801d99"
             ],
             [
-              "tmm_safe_spawn-0.1.1-dev.jar",
-              835102988,
-              97676,
-              "sha256:17917331a98dc7af078615974b185a2fa95ffd408fdebde917c6889e5a2cd860"
+              "tmm_safe_spawn-0.1.2-dev.jar",
+              838368715,
+              113126,
+              "sha256:573266333d9d4cba3d1a193e9af10946116a7062983c10d78c56100cba5a4b65"
             ]
           ],
-          "id": 469991587,
-          "tag": "v0.1.1-dev"
+          "id": 470681207,
+          "tag": "v0.1.2-dev"
         },
         "receipt": {
           "attempt": 1,
-          "job": 145531236044,
-          "run": 47474689532
+          "job": 145841799930,
+          "run": 47573605186
         },
-        "sha": "bd3f3a1fd8d754687d95d75264b70de9f8ada8d1",
+        "sha": "4da3141f18d430486af2938ab2a3bded660eee91",
         "snapshot": {
           "blobs": {
             "src/main/java/io/github/heatwaveqc/tmm/worldgen/MinecraftBiomeLocator.java": "70671f705c805925eb30679e22327f0ee5e9430c",
@@ -28836,7 +28839,7 @@
             "src/main/java/io/github/heatwaveqc/tmm/worldgen/NoiseColumnOracle.java": "4a05ac8c1e8f4f3cf9f691b2b6f80c6487d18b2c",
             "src/main/java/io/github/heatwaveqc/tmm/worldgen/SafeSpawnConfig.java": "2abd1e130813f89dd111a7f396647865a3aeac81",
             "src/main/java/io/github/heatwaveqc/tmm/worldgen/SafeSpawnHandler.java": "09abac29094aecf01f42e9915a91bed5060fa174",
-            "src/main/java/io/github/heatwaveqc/tmm/worldgen/SafeSpawnMod.java": "f2a9f489df6d732e519281421f9638715fb5fa03",
+            "src/main/java/io/github/heatwaveqc/tmm/worldgen/SafeSpawnMod.java": "36ad9f0dae9a5e8ef049eb8352deb4568f4e6c2c",
             "src/main/java/io/github/heatwaveqc/tmm/worldgen/SafeSpawnPolicy.java": "d50d4bebe49d7c8b3b9a8d8903f3f3839c404e1c",
             "src/main/java/io/github/heatwaveqc/tmm/worldgen/SafeSpawnSearch.java": "5e17daefbf12b6129ff24f7c9e6e56a1f3b1e183",
             "src/main/java/io/github/heatwaveqc/tmm/worldgen/mixin/RestoreInfinityFluidPickerMixin.java": "2ec2c1e8dc4ba0fe30f68798f1603ac26a7b991c",
@@ -28878,10 +28881,12 @@
             "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/RepairTalismanCharmMixin.java": "0cc336ebdd901e277b0e71341235779e6454d58e",
             "src/main/java/io/github/heatwaveqc/tyr/utilities/shop/ShopRegistryAccess.java": "08c277d48b717790517c18d310aeb7b3e5522d9d",
             "src/main/java/io/github/heatwaveqc/tyr/utilities/storage/PortableStorageSafety.java": "6843f9f53171e67040639c352343a9b73c601932",
-            "src/main/java/io/github/heatwaveqc/tyr/utilities/storage/StorageNestingPolicy.java": "075c59bcd0d5ed76b5ee282eed8b88e2c6db5ba5"
+            "src/main/java/io/github/heatwaveqc/tyr/utilities/storage/StorageNestingPolicy.java": "075c59bcd0d5ed76b5ee282eed8b88e2c6db5ba5",
+            "src/main/java/io/github/heatwaveqc/tyr/utilities/worldgen/InfinityRouter.java": "5976832afed5b022f95c879caaa5dfb34e27371d",
+            "src/main/java/io/github/heatwaveqc/tyr/utilities/worldgen/InfinityRouterPack.java": "94b714b4fb4f6979f6da949e46adff725099b807"
           },
-          "sha": "bd3f3a1fd8d754687d95d75264b70de9f8ada8d1",
-          "tree": "0c48a65299bcf5157f704100b52c94b4d84198e0",
+          "sha": "4da3141f18d430486af2938ab2a3bded660eee91",
+          "tree": "7ca50caa9138a9d0b475b23e2c04c158224f560f",
           "types": [
             {
               "blob": "70671f705c805925eb30679e22327f0ee5e9430c",
@@ -28950,7 +28955,7 @@
               "visibility": "public"
             },
             {
-              "blob": "f2a9f489df6d732e519281421f9638715fb5fa03",
+              "blob": "36ad9f0dae9a5e8ef049eb8352deb4568f4e6c2c",
               "contract": "Safe spawn module; same identity is used for isolated registry tests.",
               "kind": "class",
               "line": 10,
@@ -29553,10 +29558,43 @@
               "package": "io.github.heatwaveqc.tyr.utilities.storage",
               "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/storage/StorageNestingPolicy.java",
               "visibility": "public"
+            },
+            {
+              "blob": "5976832afed5b022f95c879caaa5dfb34e27371d",
+              "contract": "Original C3 router transformation; inputs are local exact publisher archives, never bundled data.",
+              "kind": "class",
+              "line": 12,
+              "members": "<init>, canonical, choose, digest, generate, gradient",
+              "name": "InfinityRouter",
+              "package": "io.github.heatwaveqc.tyr.utilities.worldgen",
+              "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/worldgen/InfinityRouter.java",
+              "visibility": "public"
+            },
+            {
+              "blob": "94b714b4fb4f6979f6da949e46adff725099b807",
+              "contract": "Registers a required in-memory server-data pack, before registry loading on either physical side.",
+              "kind": "class",
+              "line": 18,
+              "members": "<init>, createPack, onAddPackFinders",
+              "name": "InfinityRouterPack",
+              "package": "io.github.heatwaveqc.tyr.utilities.worldgen",
+              "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/worldgen/InfinityRouterPack.java",
+              "visibility": "public"
+            },
+            {
+              "blob": "94b714b4fb4f6979f6da949e46adff725099b807",
+              "contract": "No generated upstream data is written to disk, even on reload.",
+              "kind": "class",
+              "line": 67,
+              "members": "<init>, close, getNamespaces, getResource, getRootResource, listResources",
+              "name": "InfinityRouterPack.MemoryResources",
+              "package": "io.github.heatwaveqc.tyr.utilities.worldgen",
+              "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/worldgen/InfinityRouterPack.java",
+              "visibility": "private"
             }
           ]
         },
-        "version": "0.1.1-dev"
+        "version": "0.1.2-dev"
       },
       "release_status": "verified",
       "source": {
@@ -29566,7 +29604,7 @@
           "src/main/java/io/github/heatwaveqc/tmm/worldgen/NoiseColumnOracle.java": "4a05ac8c1e8f4f3cf9f691b2b6f80c6487d18b2c",
           "src/main/java/io/github/heatwaveqc/tmm/worldgen/SafeSpawnConfig.java": "2abd1e130813f89dd111a7f396647865a3aeac81",
           "src/main/java/io/github/heatwaveqc/tmm/worldgen/SafeSpawnHandler.java": "09abac29094aecf01f42e9915a91bed5060fa174",
-          "src/main/java/io/github/heatwaveqc/tmm/worldgen/SafeSpawnMod.java": "f2a9f489df6d732e519281421f9638715fb5fa03",
+          "src/main/java/io/github/heatwaveqc/tmm/worldgen/SafeSpawnMod.java": "36ad9f0dae9a5e8ef049eb8352deb4568f4e6c2c",
           "src/main/java/io/github/heatwaveqc/tmm/worldgen/SafeSpawnPolicy.java": "d50d4bebe49d7c8b3b9a8d8903f3f3839c404e1c",
           "src/main/java/io/github/heatwaveqc/tmm/worldgen/SafeSpawnSearch.java": "5e17daefbf12b6129ff24f7c9e6e56a1f3b1e183",
           "src/main/java/io/github/heatwaveqc/tmm/worldgen/mixin/RestoreInfinityFluidPickerMixin.java": "2ec2c1e8dc4ba0fe30f68798f1603ac26a7b991c",
@@ -29608,10 +29646,12 @@
           "src/main/java/io/github/heatwaveqc/tyr/utilities/mixin/RepairTalismanCharmMixin.java": "0cc336ebdd901e277b0e71341235779e6454d58e",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/shop/ShopRegistryAccess.java": "08c277d48b717790517c18d310aeb7b3e5522d9d",
           "src/main/java/io/github/heatwaveqc/tyr/utilities/storage/PortableStorageSafety.java": "6843f9f53171e67040639c352343a9b73c601932",
-          "src/main/java/io/github/heatwaveqc/tyr/utilities/storage/StorageNestingPolicy.java": "075c59bcd0d5ed76b5ee282eed8b88e2c6db5ba5"
+          "src/main/java/io/github/heatwaveqc/tyr/utilities/storage/StorageNestingPolicy.java": "075c59bcd0d5ed76b5ee282eed8b88e2c6db5ba5",
+          "src/main/java/io/github/heatwaveqc/tyr/utilities/worldgen/InfinityRouter.java": "5976832afed5b022f95c879caaa5dfb34e27371d",
+          "src/main/java/io/github/heatwaveqc/tyr/utilities/worldgen/InfinityRouterPack.java": "94b714b4fb4f6979f6da949e46adff725099b807"
         },
-        "sha": "a7c9e50dfa7e61fd123fbd3ff6d0fd2a51d0283a",
-        "tree": "981567a4699bb9d4132c2e558248c430c122b9d3",
+        "sha": "4da3141f18d430486af2938ab2a3bded660eee91",
+        "tree": "7ca50caa9138a9d0b475b23e2c04c158224f560f",
         "types": [
           {
             "blob": "70671f705c805925eb30679e22327f0ee5e9430c",
@@ -29680,7 +29720,7 @@
             "visibility": "public"
           },
           {
-            "blob": "f2a9f489df6d732e519281421f9638715fb5fa03",
+            "blob": "36ad9f0dae9a5e8ef049eb8352deb4568f4e6c2c",
             "contract": "Safe spawn module; same identity is used for isolated registry tests.",
             "kind": "class",
             "line": 10,
@@ -30283,6 +30323,39 @@
             "package": "io.github.heatwaveqc.tyr.utilities.storage",
             "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/storage/StorageNestingPolicy.java",
             "visibility": "public"
+          },
+          {
+            "blob": "5976832afed5b022f95c879caaa5dfb34e27371d",
+            "contract": "Original C3 router transformation; inputs are local exact publisher archives, never bundled data.",
+            "kind": "class",
+            "line": 12,
+            "members": "<init>, canonical, choose, digest, generate, gradient",
+            "name": "InfinityRouter",
+            "package": "io.github.heatwaveqc.tyr.utilities.worldgen",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/worldgen/InfinityRouter.java",
+            "visibility": "public"
+          },
+          {
+            "blob": "94b714b4fb4f6979f6da949e46adff725099b807",
+            "contract": "Registers a required in-memory server-data pack, before registry loading on either physical side.",
+            "kind": "class",
+            "line": 18,
+            "members": "<init>, createPack, onAddPackFinders",
+            "name": "InfinityRouterPack",
+            "package": "io.github.heatwaveqc.tyr.utilities.worldgen",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/worldgen/InfinityRouterPack.java",
+            "visibility": "public"
+          },
+          {
+            "blob": "94b714b4fb4f6979f6da949e46adff725099b807",
+            "contract": "No generated upstream data is written to disk, even on reload.",
+            "kind": "class",
+            "line": 67,
+            "members": "<init>, close, getNamespaces, getResource, getRootResource, listResources",
+            "name": "InfinityRouterPack.MemoryResources",
+            "package": "io.github.heatwaveqc.tyr.utilities.worldgen",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/utilities/worldgen/InfinityRouterPack.java",
+            "visibility": "private"
           }
         ]
       },
