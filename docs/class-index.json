@@ -2,7 +2,7 @@
   "repositories": {
     "heatwaveqc/Creatures-of-the-Night": {
       "release": null,
-      "release_status": "no published version",
+      "release_status": "stale or unverified",
       "source": {
         "blobs": {},
         "sha": "4a86b8232ec80cb0a70bacad966bb5d2450616df",
@@ -13,7 +13,7 @@
     },
     "heatwaveqc/Dreadlands": {
       "release": null,
-      "release_status": "no published version",
+      "release_status": "stale or unverified",
       "source": {
         "blobs": {},
         "sha": "a3083ddf6c0e3bcfce533ffa477967edc5cb0b7f",
@@ -318,7 +318,7 @@
         },
         "version": "0.1.0-dev"
       },
-      "release_status": "verified",
+      "release_status": "stale or unverified",
       "source": {
         "blobs": {
           "src/main/java/io/github/heatwaveqc/tmm/friendship/FriendshipBlock.java": "e512b4a468ee5040dd63851cdc0bbce6dbea3753",
@@ -1121,7 +1121,7 @@
         },
         "version": "0.1.1-dev"
       },
-      "release_status": "verified",
+      "release_status": "stale or unverified",
       "source": {
         "blobs": {
           "src/main/java/io/github/heatwaveqc/traders/vengeance/TradersVengeance.java": "eb5624ed5cbf2023de6908cdc5f8cf935041a76c",
@@ -5618,7 +5618,7 @@
         },
         "version": "0.1.0-dev"
       },
-      "release_status": "verified",
+      "release_status": "stale or unverified",
       "source": {
         "blobs": {
           "src/main/java/io/github/heatwaveqc/tmm/economy/ApotheosisCharmPotionBridge.java": "bceb8c35a3cbd8780ccf83f8a7fbd3f1f37e69e0",
@@ -9285,7 +9285,7 @@
     },
     "heatwaveqc/Tyr-Horror": {
       "release": null,
-      "release_status": "no published version",
+      "release_status": "stale or unverified",
       "source": {
         "blobs": {},
         "sha": "a1b9bebe5cf24cae28dd6394b331e2138b765a65",
@@ -10920,7 +10920,7 @@
         },
         "version": "0.1.0-dev"
       },
-      "release_status": "verified",
+      "release_status": "stale or unverified",
       "source": {
         "blobs": {
           "src/main/java/io/github/heatwaveqc/tyr/prefab/CatalogManifest.java": "1658d5b52ed715298895b9d846f7e86c6a19f57b",
@@ -11120,7 +11120,7 @@
     },
     "heatwaveqc/Tyr-Progression": {
       "release": null,
-      "release_status": "no published version",
+      "release_status": "stale or unverified",
       "source": {
         "blobs": {
           "src/main/java/io/github/heatwaveqc/tmm/transformations/TransformationsMod.java": "e3ca45099424336de1305be2023c1e0ae2dee73e",
@@ -11184,7 +11184,7 @@
           "src/main/java/io/github/heatwaveqc/tmm/transformations/storage/TransformationAttachments.java": "0c5d3c412e77ae19b8d265d87a3fa79f4e3b9327",
           "src/main/java/io/github/heatwaveqc/tmm/transformations/vampire/BloodBottlePolicy.java": "7d673eb8b74540e4dfb589cf40e718b2d0642e90",
           "src/main/java/io/github/heatwaveqc/tmm/transformations/vampire/JAWRBottleInterop.java": "c48f39fa3f4ebd9ffb5b16e862fe9f9cad2c98ce",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/ProgressionMod.java": "a32b75933f24621de157660a37202f0b0c79650d",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/ProgressionMod.java": "3e936e244b56efcfa4152a7e0006d8a58ec6271a",
           "src/main/java/io/github/heatwaveqc/tyr/progression/admin/AdminCapabilities.java": "3932c02552a174761dc8277c002b7f10bfca6cfa",
           "src/main/java/io/github/heatwaveqc/tyr/progression/admin/AdminCapabilityRegistry.java": "adcb904be34ac60885ec844f5437311c63243dc7",
           "src/main/java/io/github/heatwaveqc/tyr/progression/admin/AdminDiagnosis.java": "bd36a64f148fb26ac04c56aebb46dd3be4666d7f",
@@ -11301,7 +11301,7 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/data/XpModifierConfig.java": "9fbb01a3d85008f8df00c1fb7a71a91398db946c",
           "src/main/java/io/github/heatwaveqc/tyr/progression/data/XpSourceRouting.java": "677a2c2409646792af60751c205665c0cce02848",
           "src/main/java/io/github/heatwaveqc/tyr/progression/data/schema/CombatStatusSchemas.java": "f5bfe623f9f47dca3a4e7f2dac22a118af106511",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/data/schema/FormSchemas.java": "fb89e30e61c7b6466e69dd787bd2c8df2aac7e20",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/data/schema/FormSchemas.java": "72704803c7cde3231f7b27313a257ee0b54087e2",
           "src/main/java/io/github/heatwaveqc/tyr/progression/data/schema/GrowthEconomySchemas.java": "1e0c9052ccfe3c41e25f064c12b481c43337a891",
           "src/main/java/io/github/heatwaveqc/tyr/progression/data/schema/HarvestSchemas.java": "ae6a594c315d0db8c96730e21a26d318d9f0c2f0",
           "src/main/java/io/github/heatwaveqc/tyr/progression/data/schema/SpecializedSchemas.java": "4a16127c9ccf8be1e34dbdb6b6a2e680f3fea4f8",
@@ -11424,7 +11424,7 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/LavaTreasurePolicy.java": "20d530a22ec1e9814e000da88276d5f9419cd5d4",
           "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/LethalRescuePolicy.java": "39e73591c963d4c8e000bfbe479dc61dcffa9490",
           "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/LichPhysiologyPolicy.java": "b895fb89ab0215d895f02b259ce0fb22be71feef",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/LichSkillMath.java": "d64dd9c59a42e7bd67073e92cc453a949348ff74",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/LichSkillMath.java": "722dfb27ab3d8b3b673759065f6e2c736d1a3c2a",
           "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/LiveRankGate.java": "3d182883d542f1816e5cb519ab8075ef3650fd46",
           "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/MagicAffinityMath.java": "0b5dd30a0d76c970ba8bcc298dee87eaa72238c9",
           "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/MagicSkillMath.java": "5f7d3c6d84cf9ee4ba7b242ea69c33c9516393df",
@@ -11790,6 +11790,7 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/JawrForbiddenSummonObservationMixin.java": "306d034238b156fb5fdad79bec41e9aae59f5e6a",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/JawrHowlObservationMixin.java": "c2195a23d589880abfa71f0c274d589db4baf595",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/JawrInfusionRitualMixin.java": "0807e6b1e35913fa7d36f131bb1acb5b19996c11",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/JawrLichRaisedLifetimeMixin.java": "eceb427ad1b00f739c17ea8116fb6faabed92a29",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/JawrManifestationRitualMixin.java": "e89e032a964ca8794e16e7b8946007e1adf8ee45",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/JawrMineRitualMixin.java": "11b911b9b273b8ef3399ef42a9c6c21e9a6916fb",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/JawrMovementRitualMixin.java": "f7ac6572f2616dbbbdd3e17fb8f41a753e8979a5",
@@ -12114,8 +12115,9 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/forms/JawrFormState.java": "4b99706c07b0456591c53bfb78b1af00a280febc",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/forms/LichEffects.java": "ab96f95a6ac3b005549dd2cfae852e159bb59319",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/forms/LichRescueReceipts.java": "eee69ccd33b993623327eef7afffc42b55f63b00",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/forms/LichServantEffects.java": "252542f98ed54677686814cc1dca55061459126f",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/forms/LichServantLimits.java": "291f7388f8eb4b13946fa85f81a1f7b6833b1746",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/forms/LichServantEffects.java": "72265656cbad5dbc885dd5423454f6858e2c4d51",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/forms/LichServantHealth.java": "6089dca67688e64524019bbc2a2fa91d07eae476",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/forms/LichServantLimits.java": "4351a03a97b72d7d62b5a10241b3cd993fb4f7da",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/forms/LichSoulCapacity.java": "a8e583fdf2526921aff80f9e390a3f2d545f09f9",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/forms/NativeBiteContext.java": "94b3365e55bf500f986d2d5041fa2fde7d978cf2",
           "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/forms/NativeBloodCost.java": "5aa8a59a90291d1753624adf02497d5e31efd432",
@@ -12150,8 +12152,8 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/state/Track.java": "cead1314c3d5cc2b3523ae0c3422b4460ccc14b7",
           "src/main/java/io/github/heatwaveqc/tyr/progression/state/Wallet.java": "a79eeee87edee112f06ba108a8ce38d8b5758f52"
         },
-        "sha": "8364a8d0852ee5a60dcbb7997edf03d96ab01d02",
-        "tree": "00478d1e9123fa4bbdfe48570f7af30ea5213d4d",
+        "sha": "93d46b3a4f720d9de67aa7d082beb0ad9c15234a",
+        "tree": "596f4c19ef87a35826377cce4dbb78e614efef07",
         "types": [
           {
             "blob": "e3ca45099424336de1305be2023c1e0ae2dee73e",
@@ -12858,7 +12860,7 @@
             "visibility": "public"
           },
           {
-            "blob": "a32b75933f24621de157660a37202f0b0c79650d",
+            "blob": "3e936e244b56efcfa4152a7e0006d8a58ec6271a",
             "contract": "",
             "kind": "class",
             "line": 25,
@@ -15388,7 +15390,7 @@
             "visibility": "package"
           },
           {
-            "blob": "fb89e30e61c7b6466e69dd787bd2c8df2aac7e20",
+            "blob": "72704803c7cde3231f7b27313a257ee0b54087e2",
             "contract": "Schema contracts for existing native services; does not introduce new event handlers.",
             "kind": "class",
             "line": 11,
@@ -17555,7 +17557,7 @@
             "visibility": "public"
           },
           {
-            "blob": "d64dd9c59a42e7bd67073e92cc453a949348ff74",
+            "blob": "722dfb27ab3d8b3b673759065f6e2c736d1a3c2a",
             "contract": "Engineering ceilings, not authored skill ranks or power goals.",
             "kind": "class",
             "line": 4,
@@ -22931,6 +22933,17 @@
             "name": "JawrInfusionRitualMixin",
             "package": "io.github.heatwaveqc.tyr.progression.mxp.mixin",
             "path": "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/JawrInfusionRitualMixin.java",
+            "visibility": "public"
+          },
+          {
+            "blob": "eceb427ad1b00f739c17ea8116fb6faabed92a29",
+            "contract": "Adjust the native duration assigned to new raised corpses, never the expiry tick.",
+            "kind": "class",
+            "line": 13,
+            "members": "tyr$raisedLifetime",
+            "name": "JawrLichRaisedLifetimeMixin",
+            "package": "io.github.heatwaveqc.tyr.progression.mxp.mixin",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/JawrLichRaisedLifetimeMixin.java",
             "visibility": "public"
           },
           {
@@ -28533,7 +28546,7 @@
             "visibility": "private"
           },
           {
-            "blob": "252542f98ed54677686814cc1dca55061459126f",
+            "blob": "72265656cbad5dbc885dd5423454f6858e2c4d51",
             "contract": "Live native ownership checks at combat boundaries; no saved buffs or world scan.",
             "kind": "class",
             "line": 19,
@@ -28544,11 +28557,22 @@
             "visibility": "public"
           },
           {
-            "blob": "291f7388f8eb4b13946fa85f81a1f7b6833b1746",
-            "contract": "Known native zombie/skeleton families only.",
+            "blob": "6089dca67688e64524019bbc2a2fa91d07eae476",
+            "contract": "Reconcile one reserved max-health modifier against verified live undead ownership.",
             "kind": "class",
-            "line": 11,
-            "members": "<init>, boosted, ritual, spell",
+            "line": 25,
+            "members": "<init>, hasActiveOwner, join, reconcile, register, stopped",
+            "name": "LichServantHealth",
+            "package": "io.github.heatwaveqc.tyr.progression.runtime.forms",
+            "path": "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/forms/LichServantHealth.java",
+            "visibility": "public"
+          },
+          {
+            "blob": "4351a03a97b72d7d62b5a10241b3cd993fb4f7da",
+            "contract": "Native undead summon-family limits and newly raised Ethereal lifetimes; no new spawn path.",
+            "kind": "class",
+            "line": 14,
+            "members": "<init>, boosted, raisedLifetime, ritual, spell",
             "name": "LichServantLimits",
             "package": "io.github.heatwaveqc.tyr.progression.runtime.forms",
             "path": "src/main/java/io/github/heatwaveqc/tyr/progression/runtime/forms/LichServantLimits.java",
@@ -30103,7 +30127,7 @@
         },
         "version": "0.1.2-dev"
       },
-      "release_status": "verified",
+      "release_status": "stale or unverified",
       "source": {
         "blobs": {
           "src/main/java/io/github/heatwaveqc/tmm/worldgen/MinecraftBiomeLocator.java": "70671f705c805925eb30679e22327f0ee5e9430c",
