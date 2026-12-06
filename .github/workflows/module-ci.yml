@@ -7,9 +7,13 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+  actions: read
 jobs:
   module:
-    uses: heatwaveqc/Tyr-Development-Standards/.github/workflows/standalone-module-ci.yml@c5fd03c6516afba909746b770f08370b91c051a7
+    uses: heatwaveqc/Tyr-Development-Standards/.github/workflows/standalone-module-ci.yml@d2c0c3bf339dc53b7a30ef6e0a99a45ca74f795c
     with:
       gradle_version: '8.14.3'
       mod_id: tyr_library
+      nonbuild_markdown_paths: |
+        AGENTS.md
+        docs/INTEGRATION-OPERATIONS.md

@@ -54,7 +54,7 @@
     "verified_at": "2026-12-05T19:03:35Z"
   },
   "caller": "native-clean.yml",
-  "candidate_workflow_blob": "9654b75393545eb793aff6c0ce1b57df49b96fb2",
+  "candidate_workflow_blob": "d3611e4de39c9302d6e04fddce8ec6545e0f4b1f",
   "integrator_ids": [
     22598785
   ],
@@ -72,18 +72,26 @@
       {
         "app_id": 15368,
         "context": "module / verify",
-        "identity_format": "module-commit-v1",
+        "identity_format": "module-scope-v1",
         "required_steps": [
           "Checkout exact candidate",
           "Verify checkout and toolchain selection",
+          "Classify exact candidate and verify full baseline"
+        ],
+        "workflow": "module-ci.yml",
+        "workflow_blob": "d3611e4de39c9302d6e04fddce8ec6545e0f4b1f",
+        "workflow_id": 437549996,
+        "allowed_skipped_steps": [
+          "Retain Markdown-only validation evidence",
+          "Run actions/setup-java@v4",
+          "Run gradle/actions/setup-gradle@v4",
           "Compile, run module checks, build local JAR",
           "Retain separate bounded-CI diagnostic evidence",
           "Verify tests, JAR metadata and record artifact provenance",
-          "Retain verification evidence"
-        ],
-        "workflow": "module-ci.yml",
-        "workflow_blob": "9654b75393545eb793aff6c0ce1b57df49b96fb2",
-        "workflow_id": 437549996
+          "Retain verification evidence",
+          "Post Run gradle/actions/setup-gradle@v4",
+          "Post Run actions/setup-java@v4"
+        ]
       }
     ],
     "repository_id": 1479768009
@@ -96,5 +104,5 @@
   "repository": "heatwaveqc/Tyr-Library",
   "schema": 2,
   "target": "main",
-  "tooling_sha": "a3d02b950e4a28458d606fdf96c8640b732ff215"
+  "tooling_sha": "d2c0c3bf339dc53b7a30ef6e0a99a45ca74f795c"
 }
