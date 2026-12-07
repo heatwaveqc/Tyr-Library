@@ -12720,37 +12720,37 @@
           "io.github.heatwaveqc.tyr.progression.state.Track",
           "io.github.heatwaveqc.tyr.progression.state.Wallet"
         ],
-        "jar_sha256": "69423b2eb88fd939b480f03281e80d2072d0888ac4ad55ebb248f553a6aac144",
+        "jar_sha256": "9b2d598484344f199a6d4e9ce04eab9170d89924b09deaa4f25c25797a8385f6",
         "key": {
           "assets": [
             [
               "SHA256SUMS",
-              843352840,
+              843706193,
               184,
-              "sha256:b54ce591f830388ff58c27629ffbeda3e9ff4f50634d6d4a73f21dbb6704f59a"
+              "sha256:f57b7cdff5a231cc2f2964644be1de24a2bd51bbba75d2f4568645061ddedca7"
             ],
             [
               "release-manifest.json",
-              843352832,
+              843706190,
               1801,
-              "sha256:c4777e42da64ce4f86a0b7eecca14198903c5af09cf5596d45b9dfb522db78e2"
+              "sha256:dc314432b6826dd8f5e02892024aba7021a106b4ba8b311f9258decd04fd06fa"
             ],
             [
-              "tyr_progression-0.1.1-dev.jar",
-              843352841,
-              4433849,
-              "sha256:69423b2eb88fd939b480f03281e80d2072d0888ac4ad55ebb248f553a6aac144"
+              "tyr_progression-0.1.2-dev.jar",
+              843706189,
+              4433937,
+              "sha256:9b2d598484344f199a6d4e9ce04eab9170d89924b09deaa4f25c25797a8385f6"
             ]
           ],
-          "id": 471697756,
-          "tag": "v0.1.1-dev"
+          "id": 471777388,
+          "tag": "v0.1.2-dev"
         },
         "receipt": {
           "attempt": 1,
-          "job": 146336799768,
-          "run": 47729952747
+          "job": 146378943083,
+          "run": 47743195290
         },
-        "sha": "2a1241596928179aab6945c1e9e3338c14f843fd",
+        "sha": "55d0eeac2fda1e22b08986eaa474b5bf4a3cf619",
         "snapshot": {
           "blobs": {
             "src/main/java/io/github/heatwaveqc/tmm/transformations/TransformationsMod.java": "e3ca45099424336de1305be2023c1e0ae2dee73e",
@@ -12802,7 +12802,7 @@
             "src/main/java/io/github/heatwaveqc/tmm/transformations/mixin/DragonSurvivalDeathRepeatMixin.java": "c8510861b725b8677cfc1cb2e41ff935f87422fc",
             "src/main/java/io/github/heatwaveqc/tmm/transformations/mixin/ForbiddenMagicDracolichAcquisitionMixin.java": "2ea08c67888cbc0b5ed8c14bd2e4227df678686f",
             "src/main/java/io/github/heatwaveqc/tmm/transformations/mixin/GoetyDracolichAcquisitionMixin.java": "11548fdc3e302f6da4d2dd095073531000966f1c",
-            "src/main/java/io/github/heatwaveqc/tmm/transformations/mixin/JawrVampireFoodPenaltyMixin.java": "9ef3b22b2b31ba4a9d91ebc42a8d8ee4f8953059",
+            "src/main/java/io/github/heatwaveqc/tmm/transformations/mixin/JawrVampireFoodPenaltyMixin.java": "5928fd227edb1e71e6572346d3e566999e30374e",
             "src/main/java/io/github/heatwaveqc/tmm/transformations/mixin/MahouCatalystExchangeMixin.java": "527ec800aacf229f2333cc0a6ac63ed46720ae6f",
             "src/main/java/io/github/heatwaveqc/tmm/transformations/mixin/NewbieDragonAcquisitionMixin.java": "3fdb008d768d534740fa9d1c6499a76205476405",
             "src/main/java/io/github/heatwaveqc/tmm/transformations/mixin/NewbieVampireAcquisitionMixin.java": "573530d8cb6215104b22651342506e4b62936d6d",
@@ -13534,7 +13534,7 @@
             "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/PrimalScrollObservationMixin.java": "56d23c12392bd0a0da8365e658a6a48c2ad5dc7c",
             "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/PrimalSpellTimingMixin.java": "5a3e4a81f724b6ddcd988c8626e67b6187fb0705",
             "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/PrimalWandPaymentMixin.java": "b9684fbe2f0fc0b48d971be725201d3d521d48bf",
-            "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/PsiItemCadMixin.java": "247da2cb4fd3cfe8656105b214c7807a5db880bc",
+            "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/PsiItemCadMixin.java": "209224b0f3269cbd380f14098f51933917169207",
             "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/PsiLoopcastMixin.java": "765d9d2397a87ff41352bd85eaf57d92009edc6a",
             "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/PsiSpellCastEventMixin.java": "09b9dd9907d000d788dc890c15a97f2956bf8ed8",
             "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/mixin/RootsResourceRegenMixin.java": "ace4ca8e088bec6fd2dacdd2f2f14b31ad1c98cd",
@@ -13814,8 +13814,8 @@
             "src/main/java/io/github/heatwaveqc/tyr/progression/state/Track.java": "cead1314c3d5cc2b3523ae0c3422b4460ccc14b7",
             "src/main/java/io/github/heatwaveqc/tyr/progression/state/Wallet.java": "a79eeee87edee112f06ba108a8ce38d8b5758f52"
           },
-          "sha": "2a1241596928179aab6945c1e9e3338c14f843fd",
-          "tree": "c67e75cacaab090972ccf5d36254d3182486c2d6",
+          "sha": "55d0eeac2fda1e22b08986eaa474b5bf4a3cf619",
+          "tree": "8521d28c6ac97ba99a85077b6ed069f255a9d83a",
           "types": [
             {
               "blob": "e3ca45099424336de1305be2023c1e0ae2dee73e",
@@ -14390,8 +14390,8 @@
               "visibility": "public"
             },
             {
-              "blob": "9ef3b22b2b31ba4a9d91ebc42a8d8ee4f8953059",
-              "contract": "Exactly pinned JAWR 0.5.39: VampireEvents.onItemUseFinish(Finish) consults isSolidFood(ItemStack) before applying Hunger/Nausea.",
+              "blob": "5928fd227edb1e71e6572346d3e566999e30374e",
+              "contract": "Audited JAWR 0.5.39 and 0.5.42: VampireEvents.onItemUseFinish(Finish) consults isSolidFood(ItemStack) before applying Hunger/Nausea.",
               "kind": "class",
               "line": 16,
               "members": "tmm$approvedFoodWithoutPenalty",
@@ -25951,10 +25951,10 @@
               "visibility": "public"
             },
             {
-              "blob": "247da2cb4fd3cfe8656105b214c7807a5db880bc",
-              "contract": "Source-verified Psi 110 standard CAD cast boundaries, optional on other installations.",
+              "blob": "209224b0f3269cbd380f14098f51933917169207",
+              "contract": "Exact Psi 110 CAD payment boundaries.",
               "kind": "class",
-              "line": 14,
+              "line": 18,
               "members": "tmm$clearCast, tmm$observeDebit, tmm$postedCost",
               "name": "PsiItemCadMixin",
               "package": "io.github.heatwaveqc.tyr.progression.mxp.mixin",
@@ -31397,7 +31397,7 @@
             }
           ]
         },
-        "version": "0.1.1-dev"
+        "version": "0.1.2-dev"
       },
       "release_status": "verified",
       "source": {
