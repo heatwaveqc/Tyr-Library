@@ -5,7 +5,6 @@ import org.slf4j.Logger;
 import io.github.heatwaveqc.tyr.library.compat.physiology.NativePhysiologyState.Form;
 import io.github.heatwaveqc.tyr.library.compat.physiology.NativePhysiologyState.Presence;
 import io.github.heatwaveqc.tyr.library.compat.physiology.NativePhysiologyState.Snapshot;
-import java.lang.reflect.Method;
 import java.util.EnumMap;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerPlayer;
@@ -13,11 +12,11 @@ import net.minecraft.world.entity.player.Player;
 import net.neoforged.fml.ModList;
 
 /**
- * Shared read-only source for the five optional native providers.
+ * Shared read-only source for the four optional native providers.
  * Never creates a shadow transformation state, modifies native attachments or
  * substitutes a scoreboard tag for real provider evidence.
  *
- * A missing optional mod means ABSENT; a present but unreadable/unpinned mod
+ * A missing optional mod means ABSENT; a present but unreadable/unsupported mod
  * means UNKNOWN. The latter must fail closed during form/path admission.
  */
 public final class NativePhysiologyObservations {
@@ -35,11 +34,26 @@ public final class NativePhysiologyObservations {
         boolean present(ServerPlayer player) throws ReflectiveOperationException;
     }
 
-    private static Presence pinned(String modId, String version, ServerPlayer player,
+    /** Reviewed loader versions for the current and previous native observation contracts.
+     * Version strings are exact metadata, not arbitrary prefixes. */
+    static boolean supportsVersion(String modId, String version) {
+        if (version == null) return false;
+        return switch (modId) {
+            case "witchery" -> version.equals("0.5.39") || version.equals("0.5.39+mc1.21.1")
+                || version.equals("0.5.42") || version.equals("0.5.42+mc1.21.1");
+            case "witchery_forbidden_magic" -> version.equals("0.5.37") || version.equals("0.5.37+mc1.21.1")
+                || version.equals("0.5.42") || version.equals("0.5.42+mc1.21.1");
+            case "dragonsurvival" -> version.equals("2.0.74") || version.equals("2.0.76");
+            case "goety" -> version.equals("3.2.3");
+            default -> false;
+        };
+    }
+
+    private static Presence pinned(String modId, ServerPlayer player,
                                    BooleanProbe read) {
         var container = ModList.get().getModContainerById(modId);
         if (container.isEmpty()) return Presence.ABSENT;
-        if (!container.get().getModInfo().getVersion().toString().startsWith(version))
+        if (!supportsVersion(modId, container.get().getModInfo().getVersion().toString()))
             return Presence.UNKNOWN;
         try {
             return read.present(player) ? Presence.PRESENT : Presence.ABSENT;
@@ -75,7 +89,7 @@ public final class NativePhysiologyObservations {
             setAllDragons(observations, Presence.ABSENT);
             return;
         }
-        if (!container.get().getModInfo().getVersion().toString().startsWith("2.0.74")) {
+        if (!supportsVersion("dragonsurvival", container.get().getModInfo().getVersion().toString())) {
             setAllDragons(observations, Presence.UNKNOWN);
             return;
         }
@@ -126,15 +140,15 @@ public final class NativePhysiologyObservations {
             return new Snapshot(found);
         }
         found.put(Form.JAWR_VAMPIRE,
-            pinned("witchery", "0.5.39", player, p ->
+            pinned("witchery", player, p ->
                 attachmentFlag(JAWR + "vampire.VampirePlayerAttachment", "isVampire", p)));
         found.put(Form.JAWR_WEREWOLF,
-            pinned("witchery", "0.5.39", player, p ->
+            pinned("witchery", player, p ->
                 attachmentFlag(JAWR + "werewolf.WerewolfPlayerAttachment", "isWerewolf", p)));
         found.put(Form.GOETY_LICH,
-            pinned("goety", "3.2.3", player, NativePhysiologyObservations::goetyLich));
+            pinned("goety", player, NativePhysiologyObservations::goetyLich));
         found.put(Form.FORBIDDEN_MAGIC_LICH,
-            pinned("witchery_forbidden_magic", "0.5.37", player, p ->
+            pinned("witchery_forbidden_magic", player, p ->
                 attachmentFlag(FORBIDDEN, "isLich", p)));
         setDragon(found, player);
         return new Snapshot(found);
