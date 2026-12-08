@@ -10935,8 +10935,8 @@
           "src/main/java/io/github/heatwaveqc/tyr/prefab/mixin/GuiHouseMixin.java": "13bc0033f30aa33c0c3721e1b471fb24b6ff6628",
           "src/main/java/io/github/heatwaveqc/tyr/prefab/mixin/HouseConfigurationMixin.java": "668f53c4f3233a63a36da49a5dee059f59455607"
         },
-        "sha": "da580a30a739ecb0ead0181fab79551544452abe",
-        "tree": "5102943e00cc64e9dcc8fef2acf81b507b0b51df",
+        "sha": "88e1090209d8e164f2f473bf49bd9363cf886603",
+        "tree": "bff11a40d0917eca065836c10dce66d04a630394",
         "types": [
           {
             "blob": "1658d5b52ed715298895b9d846f7e86c6a19f57b",
