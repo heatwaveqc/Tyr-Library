@@ -3,7 +3,7 @@ loaderVersion="[1,)"
 license="MIT"
 [[mods]]
 modId="tyr_library"
-version="0.2.0"
+version="0.2.1"
 displayName="Tyr Library"
 description='''Shared Tyr Minecraft utilities and optional recipe viewer integration.'''
 [[dependencies.tyr_library]]
