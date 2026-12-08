@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.1 — native physiology compatibility patch
+
+- Restore native physiology observations for the exact reviewed TMM roster: Dragon Survival 2.0.76 and Witchery / Forbidden Magic 0.5.42+mc1.21.1; retain the reviewed historical versions and Goety 3.2.3.
+- Replace ambiguous version prefixes with exact reviewed metadata families, retaining missing/unknown distinctions, read-only observation and fail-closed admission. Public Snapshot API unchanged.
+- Add positive and negative version regression coverage. Exact provider ABI evidence is recorded in #4 / PR #40; consumer path admission and gameplay QA remain separate.
+- No new redistributed third-party material, native dependency version, or gameplay policy change.
+
 ## 0.2.0 — shared foundation dependency release candidate
 
 - Shared configuration snapshot publication and typed registration catalog (previously source-integrated, not in v0.1.0).
