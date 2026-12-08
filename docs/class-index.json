@@ -2,7 +2,7 @@
   "repositories": {
     "heatwaveqc/Creatures-of-the-Night": {
       "release": null,
-      "release_status": "no published version",
+      "release_status": "stale or unverified",
       "source": {
         "blobs": {},
         "sha": "1e4d9facded1dba4ea9ae49d77799682f7b6c783",
@@ -13,7 +13,7 @@
     },
     "heatwaveqc/Dreadlands": {
       "release": null,
-      "release_status": "no published version",
+      "release_status": "stale or unverified",
       "source": {
         "blobs": {},
         "sha": "1987fe8626ebf837481e39c1edbb2eb219deb257",
@@ -318,7 +318,7 @@
         },
         "version": "0.1.0-dev"
       },
-      "release_status": "verified",
+      "release_status": "stale or unverified",
       "source": {
         "blobs": {
           "src/main/java/io/github/heatwaveqc/tmm/friendship/FriendshipBlock.java": "e512b4a468ee5040dd63851cdc0bbce6dbea3753",
@@ -1121,7 +1121,7 @@
         },
         "version": "0.1.1-dev"
       },
-      "release_status": "verified",
+      "release_status": "stale or unverified",
       "source": {
         "blobs": {
           "src/main/java/io/github/heatwaveqc/traders/vengeance/TradersVengeance.java": "eb5624ed5cbf2023de6908cdc5f8cf935041a76c",
@@ -5618,7 +5618,7 @@
         },
         "version": "0.1.1-dev"
       },
-      "release_status": "verified",
+      "release_status": "stale or unverified",
       "source": {
         "blobs": {
           "src/main/java/io/github/heatwaveqc/tmm/economy/ApotheosisCharmPotionBridge.java": "bceb8c35a3cbd8780ccf83f8a7fbd3f1f37e69e0",
@@ -5697,7 +5697,7 @@
           "src/main/java/io/github/heatwaveqc/tmm/economy/client/PortableApothicScreen.java": "b7f9833f1d2400e26bc7785864ca0701fb5ff991",
           "src/main/java/io/github/heatwaveqc/tmm/economy/client/VirtualShelfScreen.java": "68c5ca318ea6a7de533162387d16a901c6af07bf",
           "src/main/java/io/github/heatwaveqc/tmm/economy/compat/EconomyMixinRequirements.java": "088f0527f578a36e3b7c2de080d3226cd6ca4c0b",
-          "src/main/java/io/github/heatwaveqc/tmm/economy/compat/EconomyProviderPolicy.java": "b2423cbd17887eb3e20140b90690b03b3173f06d",
+          "src/main/java/io/github/heatwaveqc/tmm/economy/compat/EconomyProviderPolicy.java": "938fc365b788e169eba10fcf7220bd4e7d1c35b3",
           "src/main/java/io/github/heatwaveqc/tmm/economy/compat/GoetySoulAbsorberCapability.java": "63bd15e4fba17d600ea66c3a32fa2a817582570a",
           "src/main/java/io/github/heatwaveqc/tmm/economy/compat/SingleItemInsertion.java": "ee2ee253ffa04ef99fea44e8b2e4cdbd32bf2894",
           "src/main/java/io/github/heatwaveqc/tmm/economy/converter/AccountRefill.java": "94325bf0d031e915410fab6b9e138e4253210df4",
@@ -5855,8 +5855,8 @@
           "src/main/java/io/github/heatwaveqc/tmm/economy/valuation/ValuationAmount.java": "b0adcff25497b5d3480d0eec47c03739634bb26b",
           "src/main/java/io/github/heatwaveqc/tmm/economy/valuation/ValuationProfiles.java": "d45f72d2bf15ab7638c9393365e5c4d12474f874"
         },
-        "sha": "2d9dc979d5017625cdab95d5370397e2f17a2281",
-        "tree": "6b62b536a13fba21556b7f88be0a7814ed9bfac1",
+        "sha": "22d05739c3b119b76a0a1bb303e76044993289b2",
+        "tree": "d5152c4c6b30f355804f1a82c1010decf76ea88d",
         "types": [
           {
             "blob": "bceb8c35a3cbd8780ccf83f8a7fbd3f1f37e69e0",
@@ -6827,7 +6827,7 @@
             "visibility": "public"
           },
           {
-            "blob": "b2423cbd17887eb3e20140b90690b03b3173f06d",
+            "blob": "938fc365b788e169eba10fcf7220bd4e7d1c35b3",
             "contract": "Economy owns these feature requirements; Library supplies metadata only.",
             "kind": "class",
             "line": 9,
@@ -9285,7 +9285,7 @@
     },
     "heatwaveqc/Tyr-Horror": {
       "release": null,
-      "release_status": "no published version",
+      "release_status": "stale or unverified",
       "source": {
         "blobs": {},
         "sha": "a41690aa9e9642d20ba203159775c936a2a21c95",
@@ -9352,37 +9352,37 @@
           "io.github.heatwaveqc.tyr.library.transaction.MeasuredPayment",
           "io.github.heatwaveqc.tyr.library.transaction.ReceiptHistory"
         ],
-        "jar_sha256": "f2f7d8d5a9d7a6a175090c70e74826ceec0f55e9197a5ee0178aecac5eed03b1",
+        "jar_sha256": "cbb13ba65e39b63d5821aaaed63cb52a7c24986e3103f5c9e8d67893f34554b1",
         "key": {
           "assets": [
             [
               "SHA256SUMS",
-              825045549,
+              848959908,
               176,
-              "sha256:eff7ec553ad4ac380022606acb03e302fab4bf5c3f69616ecb77d4ecbc32fd72"
+              "sha256:8e3bb231273c46d5a6ac2475434b1ff232ee8439a44775c3ff429807deb34e29"
             ],
             [
               "release-manifest.json",
-              825045553,
+              848959910,
               1630,
-              "sha256:54c497c6d7277b7fb6304e5705a5c47718251c89111ffa13e564d2fa8b769338"
+              "sha256:2198d36153e9305ec672ae8b6b97729a904040c4362848066cc755789892f9e6"
             ],
             [
-              "tyr_library-0.2.0.jar",
-              825045547,
-              100033,
-              "sha256:f2f7d8d5a9d7a6a175090c70e74826ceec0f55e9197a5ee0178aecac5eed03b1"
+              "tyr_library-0.2.1.jar",
+              848959911,
+              100326,
+              "sha256:cbb13ba65e39b63d5821aaaed63cb52a7c24986e3103f5c9e8d67893f34554b1"
             ]
           ],
-          "id": 467148546,
-          "tag": "v0.2.0"
+          "id": 473289394,
+          "tag": "v0.2.1"
         },
         "receipt": {
           "attempt": 1,
-          "job": 143948902706,
-          "run": 47017016852
+          "job": 147243013463,
+          "run": 47997097078
         },
-        "sha": "6dbd2a7bca4f67ca70c67070c1e9e5116b769674",
+        "sha": "2a40429c467fb42ea861a03c03c4a500a9268a79",
         "snapshot": {
           "blobs": {
             "src/main/java/io/github/heatwaveqc/tyr/library/TyrLibrary.java": "c535e4d439aa9f454dd92ceb05a9cd1275ab8d96",
@@ -9395,7 +9395,7 @@
             "src/main/java/io/github/heatwaveqc/tyr/library/compat/OptionalReflection.java": "d0de637174c1b6207d2d7f805b0594fbe06623cb",
             "src/main/java/io/github/heatwaveqc/tyr/library/compat/ProviderVersions.java": "aaa7732d391418288ade46b41c790f9ac2bd0ca8",
             "src/main/java/io/github/heatwaveqc/tyr/library/compat/TickObservationCache.java": "4d2388e1db65af1f9ae9b61dc2297c69cb8cf0bd",
-            "src/main/java/io/github/heatwaveqc/tyr/library/compat/physiology/NativePhysiologyObservations.java": "818ad55dc579d0ccb2af87c46326699564df9a92",
+            "src/main/java/io/github/heatwaveqc/tyr/library/compat/physiology/NativePhysiologyObservations.java": "ff384c08bdb6f5432d27c450008cc005b3b251dd",
             "src/main/java/io/github/heatwaveqc/tyr/library/compat/physiology/NativePhysiologyState.java": "4b640318b237f7022ac4483960c948b4dc872b48",
             "src/main/java/io/github/heatwaveqc/tyr/library/condition/Comparison.java": "9762d50dc68d7fd138424ce2ad3c643869f6b92d",
             "src/main/java/io/github/heatwaveqc/tyr/library/condition/Condition.java": "efd199f06283bf1e929679cebf54af9434ce8070",
@@ -9426,8 +9426,8 @@
             "src/main/java/io/github/heatwaveqc/tyr/library/transaction/MeasuredPayment.java": "f442ef0fa1cef41fe5ba5d6c3304d6cc7066cd3b",
             "src/main/java/io/github/heatwaveqc/tyr/library/transaction/ReceiptHistory.java": "f6eefc9fff9ffe9c6f05e3894fb0c6a221542e6c"
           },
-          "sha": "6dbd2a7bca4f67ca70c67070c1e9e5116b769674",
-          "tree": "6c08f3b8e10b7b2fd8bcf538db56d77ff97d4518",
+          "sha": "2a40429c467fb42ea861a03c03c4a500a9268a79",
+          "tree": "153d66ed1cef1d7b7a5a36b3c236f8a8ef177502",
           "types": [
             {
               "blob": "c535e4d439aa9f454dd92ceb05a9cd1275ab8d96",
@@ -9595,10 +9595,10 @@
               "visibility": "private"
             },
             {
-              "blob": "818ad55dc579d0ccb2af87c46326699564df9a92",
-              "contract": "Shared read-only source for the five optional native providers.",
+              "blob": "ff384c08bdb6f5432d27c450008cc005b3b251dd",
+              "contract": "Shared read-only source for the four optional native providers.",
               "kind": "class",
-              "line": 23,
+              "line": 22,
               "members": "<init>, attachmentFlag, goetyLich, observe, pinned, setAllDragons",
               "name": "NativePhysiologyObservations",
               "package": "io.github.heatwaveqc.tyr.library.compat.physiology",
@@ -9606,10 +9606,10 @@
               "visibility": "public"
             },
             {
-              "blob": "818ad55dc579d0ccb2af87c46326699564df9a92",
+              "blob": "ff384c08bdb6f5432d27c450008cc005b3b251dd",
               "contract": "",
               "kind": "interface",
-              "line": 33,
+              "line": 32,
               "members": "present",
               "name": "NativePhysiologyObservations.BooleanProbe",
               "package": "io.github.heatwaveqc.tyr.library.compat.physiology",
@@ -10025,7 +10025,7 @@
             }
           ]
         },
-        "version": "0.2.0"
+        "version": "0.2.1"
       },
       "release_status": "verified",
       "source": {
@@ -10040,7 +10040,7 @@
           "src/main/java/io/github/heatwaveqc/tyr/library/compat/OptionalReflection.java": "d0de637174c1b6207d2d7f805b0594fbe06623cb",
           "src/main/java/io/github/heatwaveqc/tyr/library/compat/ProviderVersions.java": "aaa7732d391418288ade46b41c790f9ac2bd0ca8",
           "src/main/java/io/github/heatwaveqc/tyr/library/compat/TickObservationCache.java": "4d2388e1db65af1f9ae9b61dc2297c69cb8cf0bd",
-          "src/main/java/io/github/heatwaveqc/tyr/library/compat/physiology/NativePhysiologyObservations.java": "818ad55dc579d0ccb2af87c46326699564df9a92",
+          "src/main/java/io/github/heatwaveqc/tyr/library/compat/physiology/NativePhysiologyObservations.java": "ff384c08bdb6f5432d27c450008cc005b3b251dd",
           "src/main/java/io/github/heatwaveqc/tyr/library/compat/physiology/NativePhysiologyState.java": "4b640318b237f7022ac4483960c948b4dc872b48",
           "src/main/java/io/github/heatwaveqc/tyr/library/condition/Comparison.java": "9762d50dc68d7fd138424ce2ad3c643869f6b92d",
           "src/main/java/io/github/heatwaveqc/tyr/library/condition/Condition.java": "efd199f06283bf1e929679cebf54af9434ce8070",
@@ -10071,8 +10071,8 @@
           "src/main/java/io/github/heatwaveqc/tyr/library/transaction/MeasuredPayment.java": "f442ef0fa1cef41fe5ba5d6c3304d6cc7066cd3b",
           "src/main/java/io/github/heatwaveqc/tyr/library/transaction/ReceiptHistory.java": "f6eefc9fff9ffe9c6f05e3894fb0c6a221542e6c"
         },
-        "sha": "8921511fa6198a200ed46cfcd43540a3f7943f06",
-        "tree": "da0f78c4b5115ec0aaa57c0ff31ed545f6f9c5e2",
+        "sha": "2a40429c467fb42ea861a03c03c4a500a9268a79",
+        "tree": "153d66ed1cef1d7b7a5a36b3c236f8a8ef177502",
         "types": [
           {
             "blob": "c535e4d439aa9f454dd92ceb05a9cd1275ab8d96",
@@ -10240,10 +10240,10 @@
             "visibility": "private"
           },
           {
-            "blob": "818ad55dc579d0ccb2af87c46326699564df9a92",
-            "contract": "Shared read-only source for the five optional native providers.",
+            "blob": "ff384c08bdb6f5432d27c450008cc005b3b251dd",
+            "contract": "Shared read-only source for the four optional native providers.",
             "kind": "class",
-            "line": 23,
+            "line": 22,
             "members": "<init>, attachmentFlag, goetyLich, observe, pinned, setAllDragons",
             "name": "NativePhysiologyObservations",
             "package": "io.github.heatwaveqc.tyr.library.compat.physiology",
@@ -10251,10 +10251,10 @@
             "visibility": "public"
           },
           {
-            "blob": "818ad55dc579d0ccb2af87c46326699564df9a92",
+            "blob": "ff384c08bdb6f5432d27c450008cc005b3b251dd",
             "contract": "",
             "kind": "interface",
-            "line": 33,
+            "line": 32,
             "members": "present",
             "name": "NativePhysiologyObservations.BooleanProbe",
             "package": "io.github.heatwaveqc.tyr.library.compat.physiology",
@@ -10920,7 +10920,7 @@
         },
         "version": "0.1.0-dev"
       },
-      "release_status": "verified",
+      "release_status": "stale or unverified",
       "source": {
         "blobs": {
           "src/main/java/io/github/heatwaveqc/tyr/prefab/CatalogManifest.java": "1658d5b52ed715298895b9d846f7e86c6a19f57b",
@@ -31399,7 +31399,7 @@
         },
         "version": "0.1.3-dev"
       },
-      "release_status": "verified",
+      "release_status": "stale or unverified",
       "source": {
         "blobs": {
           "src/main/java/io/github/heatwaveqc/tmm/transformations/TransformationsMod.java": "e3ca45099424336de1305be2023c1e0ae2dee73e",
@@ -31446,7 +31446,7 @@
           "src/main/java/io/github/heatwaveqc/tmm/transformations/mixin/DracolichArmorLayerMixin.java": "9a5ab5937359f89ec6ae0f046386e11b451aaeb3",
           "src/main/java/io/github/heatwaveqc/tmm/transformations/mixin/DracolichDragonModelMixin.java": "1d133adbeb34a5fda12c2461c2f3b4d5a54b94d7",
           "src/main/java/io/github/heatwaveqc/tmm/transformations/mixin/DracolichGlowLayerMixin.java": "f351c9605548c5b13b9d5848fb6dabd8b35ee5ec",
-          "src/main/java/io/github/heatwaveqc/tmm/transformations/mixin/DracolichMixinPlugin.java": "26b0e4e4fd82b46595cfd3230bbb9ec2ae29665a",
+          "src/main/java/io/github/heatwaveqc/tmm/transformations/mixin/DracolichMixinPlugin.java": "d5ea51e1ff190d18a5da4dd752d4d8599e9a58f3",
           "src/main/java/io/github/heatwaveqc/tmm/transformations/mixin/DracolichModelLoadMixin.java": "456d512050f6d288e49f2bdcf8636296df40a7a1",
           "src/main/java/io/github/heatwaveqc/tmm/transformations/mixin/DragonSurvivalDeathRepeatMixin.java": "c8510861b725b8677cfc1cb2e41ff935f87422fc",
           "src/main/java/io/github/heatwaveqc/tmm/transformations/mixin/ForbiddenMagicDracolichAcquisitionMixin.java": "2ea08c67888cbc0b5ed8c14bd2e4227df678686f",
@@ -31723,7 +31723,7 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/MxpFeedbackMath.java": "a8981bafb28257521010297db7aae691b6645cce",
           "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/NativeAttackScope.java": "ea1fc6c22b2629a4a0ccaa0c50954b1ce326ce16",
           "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/NativeCompletionScope.java": "4831d960a16e127827bebd868290d730f495c615",
-          "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/NativeProviderVersions.java": "e17494b7f867fe48f0ecb62358645addb4aa3e62",
+          "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/NativeProviderVersions.java": "08f8a3e31b0966e3bdd3bb99cfabd6c727dc4999",
           "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/NativeSpecialtyMath.java": "434aa216da66cfd8b6ea867a03985fb99bccec2f",
           "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/NativeTimingMath.java": "481a4e0704d43f997d32246bf91de737e21283de",
           "src/main/java/io/github/heatwaveqc/tyr/progression/foundation/NeoSigilPolicy.java": "4fe9be878bdfce64cbafc3ea4f9cf9282b7bc153",
@@ -32463,8 +32463,8 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/state/Track.java": "cead1314c3d5cc2b3523ae0c3422b4460ccc14b7",
           "src/main/java/io/github/heatwaveqc/tyr/progression/state/Wallet.java": "a79eeee87edee112f06ba108a8ce38d8b5758f52"
         },
-        "sha": "c0b5954900928a94734fe7c4030900b6ece67d27",
-        "tree": "079ea625a5825f8f500ab5e197a19eb3c9238aaa",
+        "sha": "392470c6f378f817e9f80ef98406f6f21cd6b58e",
+        "tree": "609c9403a2fa0563ae0369236826d99888ffa116",
         "types": [
           {
             "blob": "e3ca45099424336de1305be2023c1e0ae2dee73e",
@@ -32984,7 +32984,7 @@
             "visibility": "public"
           },
           {
-            "blob": "26b0e4e4fd82b46595cfd3230bbb9ec2ae29665a",
+            "blob": "d5ea51e1ff190d18a5da4dd752d4d8599e9a58f3",
             "contract": "Reject optional mixins unless the exactly audited target binary is loaded.",
             "kind": "class",
             "line": 12,
@@ -38264,7 +38264,7 @@
             "visibility": "public"
           },
           {
-            "blob": "e17494b7f867fe48f0ecb62358645addb4aa3e62",
+            "blob": "08f8a3e31b0966e3bdd3bb99cfabd6c727dc4999",
             "contract": "Exact compatibility groups for audited native behavior.",
             "kind": "class",
             "line": 4,
@@ -50972,7 +50972,7 @@
         },
         "version": "0.1.3-dev"
       },
-      "release_status": "verified",
+      "release_status": "stale or unverified",
       "source": {
         "blobs": {
           "src/main/java/io/github/heatwaveqc/tmm/worldgen/MinecraftBiomeLocator.java": "2e43c4439f576248e6a9d0236d5ee3c61a07c9ef",
